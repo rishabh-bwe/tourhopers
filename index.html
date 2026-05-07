@@ -1,0 +1,1763 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="robots" content="index,follow">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" href="./assets/images/favicon.png" sizes="133x133" />
+
+    <style id="tourhopers-font">
+        @font-face {
+            font-display: swap;
+            font-family: "Kaushan Script";
+            font-style: normal;
+            font-weight: 400;
+            src: url("./assets/fonts/kaushan-script-v18-latin-regular.woff2") format("woff2"), url("./assets/fonts/kaushan-script-v18-latin-regular.ttf") format("truetype")
+        }
+
+        @font-face {
+            font-display: swap;
+            font-family: "BB Torsos Pro";
+            font-style: normal;
+            font-weight: medium;
+            src: url("./assets/fonts/fonnts.com-bb-torsos-pro-medium-webfont.ttf") format("truetype")
+        }
+
+        @font-face {
+            font-display: swap;
+            font-family: Poppins;
+            font-style: normal;
+            font-weight: 400;
+            src: url("./assets/fonts/poppins-v21-latin-regular.woff2") format("woff2"), url("./assets/fonts/poppins-v21-latin-regular.ttf") format("truetype")
+        }
+
+        @font-face {
+            font-display: swap;
+            font-family: Poppins;
+            font-style: normal;
+            font-weight: 500;
+            src: url("./assets/fonts/poppins-v21-latin-500.woff2") format("woff2"), url("./assets/fonts/poppins-v21-latin-500.ttf") format("truetype")
+        }
+
+        @font-face {
+            font-display: swap;
+            font-family: Poppins;
+            font-style: normal;
+            font-weight: 600;
+            src: url("./assets/fonts/poppins-v21-latin-600.woff2") format("woff2"), url("./assets/fonts/poppins-v21-latin-600.ttf") format("truetype")
+        }
+
+        @font-face {
+            font-display: swap;
+            font-family: Poppins;
+            font-style: normal;
+            font-weight: 700;
+            src: url("./assets/fonts/poppins-v21-latin-700.woff2") format("woff2"), url("./assets/fonts/poppins-v21-latin-700.ttf") format("truetype")
+        }
+
+        @font-face {
+            font-display: swap;
+            font-family: Poppins;
+            font-style: normal;
+            font-weight: 800;
+            src: url("./assets/fonts/poppins-v21-latin-800.woff2") format("woff2"), url("./assets/fonts/poppins-v21-latin-800.ttf") format("truetype")
+        }
+    </style>
+    <title>San Francisco Archives | Tourhopers</title>
+
+    <link rel="stylesheet" href="./assets/css/style.css" />
+    <script type="module" src="./assets/js/main.js"></script>
+</head>
+
+<body class="place-archive th-home-page">
+
+    <header class="bg-white transition-all">
+        <div class="top-bar block md:hidden lg:block py-2 bg-[#fa420c1a] text-sm">
+            <div class="container flex items-center justify-between">
+                <div class="th-timeline justify-between gap-4">
+
+                    <a class="hidden lg:block" href="mailto:contact@tourhopers.com">
+                        <svg width="22" height="22" viewBox="0 0 22 22" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="22" height="22" rx="11" fill="#fff"></rect>
+                            <path
+                                d="M10.642 12.77c-.902 0-1.805-.79-2.257-1.128C6.128 10.062 5.451 9.498 5 9.16v4.74c0 .622.505 1.128 1.128 1.128h9.028a1.13 1.13 0 0 0 1.129-1.129V9.16c-.452.34-1.129.903-3.386 2.483-.451.339-1.354 1.129-2.257 1.129M15.156 6H6.128C5.505 6 5 6.505 5 7.128v.565c.903.677.79.677 4.063 3.047.338.225 1.015.902 1.58.902.564 0 1.24-.677 1.58-.79 3.272-2.37 3.159-2.37 4.062-3.046v-.678c0-.623-.506-1.128-1.129-1.128"
+                                class="fill-primary"></path>
+                        </svg>
+                    </a>
+
+                    <svg class="hidden lg:block" width="3" height="14" viewBox="0 0 3 14" fill="none"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <path d="M2.137 13.484H.863V.87h1.274z" fill="#696969" fill-opacity=".5"></path>
+                    </svg>
+
+                    <ul class="menu">
+                        <li>
+                            <a href="https://tourhopers.com/login" class="text-black hover:text-primary"
+                                class="text-black hover:text-primary" title="Login">Login</a>
+                        </li>
+                        <li>
+                            <a href="https://tourhopers.com/register" class="text-black hover:text-primary"
+                                class="text-black hover:text-primary" title="Register">Register</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="th-timeline justify-between gap-4">
+                    <span class="hidden lg:block cart-icon relative me-4 cursor-pointer open-cart">
+                        <svg width="20" height="20" viewBox="0 0 0.6 0.6" xmlns="http://www.w3.org/2000/svg">
+                            <path fill-rule="evenodd" clip-rule="evenodd"
+                                d="M.218.35A.03.03 0 0 1 .24.337h.171A.05.05 0 0 0 .455.311L.54.158A.03.03 0 0 0 .543.142.025.025 0 0 0 .525.1H.148L.144.091A.05.05 0 0 0 .098.063H.073a.025.025 0 0 0 0 .05h.006q.02.001.028.017l.071.149a.05.05 0 0 1-.001.046L.154.363a.05.05 0 0 0 .044.074h.275a.025.025 0 1 0 0-.05H.24A.025.025 0 0 1 .218.35M.426.261.488.15H.171l.052.109a.05.05 0 0 0 .045.029h.114A.05.05 0 0 0 .426.262"
+                                fill="#000" />
+                            <path
+                                d="M.198.463c-.028 0-.05.023-.05.05s.022.05.05.05.05-.023.05-.05-.023-.05-.05-.05m.25 0c-.028 0-.05.023-.05.05s.022.05.05.05.05-.023.05-.05-.023-.05-.05-.05"
+                                fill="#000" />
+                        </svg>
+
+                        <span
+                            class="absolute top-[5px] right-[-25px] w-[20px] h-[20px] flex items-center justify-center text-white text-[13px] rounded-full transform -translate-x-1/2 -translate-y-1/2 text-center bg-primary">
+                            0
+                        </span>
+                    </span>
+
+                    <svg class="hidden lg:block" width=" 3" height="14" viewBox="0 0 3 14" fill="none"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <path d="M2.137 13.484H.863V.87h1.274z" fill="#696969" fill-opacity=".5"></path>
+                    </svg>
+
+                    <form action="https://tourhopers.com/set-pref-currency" method="POST">
+
+                        <input type="hidden" name="_token" value="AoZ8ztP6gyhm22bYEMhnIiaZeZh0ljStXYX3WPhm"
+                            autocomplete="off">
+                        <input type="hidden" name="currency" id="currency" />
+
+                        <div x-data="{open:false}" @dropitemchange="open = !$event.detail.close"
+                            @click.outside="open = false"
+                            class="relative inline-block text-left w-full block md:hidden lg:block">
+                            <button type="button" id="site-dropdown" @click="open = !open"
+                                class="dropdown-toggle inline-flex rounded-md items-center bg-gray-50 px-2 py-1 text-xs font-medium text-gray-600 ring-1 ring-gray-500/10 ring-inset"
+                                :aria-expanded="open" aria-haspopup="true">
+                                INR (₹)
+                                <svg class="absolute top-[10px] right-[5px] animate-spin h-5 w-5 hidden"
+                                    xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                                    <circle class="opacity-25" cx="12" cy="12" r="10" stroke="#000" stroke-width="4" />
+                                    <path class="opacity-75" fill="#000"
+                                        d="M4 12a8 8 0 0 1 8-8V0C5.373 0 0 5.373 0 12zm2 5.291A7.96 7.96 0 0 1 4 12H0c0 3.042 1.135 5.824 3 7.938z" />
+                                </svg>
+                                <svg :class="{'rotate-180' : open}"
+                                    class="flex-shrink-0 ml-2 size-4 text-gray-400 transition-transform duration-300"
+                                    viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                                    <path fill-rule="evenodd"
+                                        d="M5.22 8.22a.75.75 0 0 1 1.06 0L10 11.94l3.72-3.72a.75.75 0 1 1 1.06 1.06l-4.25 4.25a.75.75 0 0 1-1.06 0L5.22 9.28a.75.75 0 0 1 0-1.06"
+                                        clip-rule="evenodd" />
+                                </svg>
+                            </button>
+
+                            <div x-show="open" x-cloak x-transition
+                                class="absolute dropdown-menu right-0 z-10 mt-2 w-full origin-top-right rounded-md bg-white shadow-lg ring-1 ring-black/5 focus:outline-none"
+                                aria-orientation="vertical" aria-labelledby="site-dropdown" tabindex="-1"
+                                @keydown.escape.window="open = false">
+                                <div class="p-2" role="none" style="display: none;">
+                                    <span
+                                        onclick="document.getElementById('currency').value='INR'; this.closest('form').submit();"
+                                        @click="$dispatch('dropitemchange', { close: true });"
+                                        class="block cursor-pointer px-4 py-1 text-[14px] text-gray-700 hover:bg-gray-100">INR
+                                    </span>
+                                    <span
+                                        onclick="document.getElementById('currency').value='GBP'; this.closest('form').submit();"
+                                        @click="$dispatch('dropitemchange', { close: true });"
+                                        class="block cursor-pointer px-4 py-1 text-[14px] text-gray-700 hover:bg-gray-100">GBP
+                                    </span>
+                                    <span
+                                        onclick="document.getElementById('currency').value='USD'; this.closest('form').submit();"
+                                        @click="$dispatch('dropitemchange', { close: true });"
+                                        class="block cursor-pointer px-4 py-1 text-[14px] text-gray-700 hover:bg-gray-100">USD
+                                    </span>
+                                    <span
+                                        onclick="document.getElementById('currency').value='EUR'; this.closest('form').submit();"
+                                        @click="$dispatch('dropitemchange', { close: true });"
+                                        class="block cursor-pointer px-4 py-1 text-[14px] text-gray-700 hover:bg-gray-100">EUR
+                                    </span>
+                                    <span
+                                        onclick="document.getElementById('currency').value='AUD'; this.closest('form').submit();"
+                                        @click="$dispatch('dropitemchange', { close: true });"
+                                        class="block cursor-pointer px-4 py-1 text-[14px] text-gray-700 hover:bg-gray-100">AUD
+                                    </span>
+                                    <span
+                                        onclick="document.getElementById('currency').value='CAD'; this.closest('form').submit();"
+                                        @click="$dispatch('dropitemchange', { close: true });"
+                                        class="block cursor-pointer px-4 py-1 text-[14px] text-gray-700 hover:bg-gray-100">CAD
+                                    </span>
+                                    <span
+                                        onclick="document.getElementById('currency').value='NZD'; this.closest('form').submit();"
+                                        @click="$dispatch('dropitemchange', { close: true });"
+                                        class="block cursor-pointer px-4 py-1 text-[14px] text-gray-700 hover:bg-gray-100">NZD
+                                    </span>
+                                    <span
+                                        onclick="document.getElementById('currency').value='HKD'; this.closest('form').submit();"
+                                        @click="$dispatch('dropitemchange', { close: true });"
+                                        class="block cursor-pointer px-4 py-1 text-[14px] text-gray-700 hover:bg-gray-100">HKD
+                                    </span>
+                                    <span
+                                        onclick="document.getElementById('currency').value='ZAR'; this.closest('form').submit();"
+                                        @click="$dispatch('dropitemchange', { close: true });"
+                                        class="block cursor-pointer px-4 py-1 text-[14px] text-gray-700 hover:bg-gray-100">ZAR
+                                    </span>
+                                    <span
+                                        onclick="document.getElementById('currency').value='SGD'; this.closest('form').submit();"
+                                        @click="$dispatch('dropitemchange', { close: true });"
+                                        class="block cursor-pointer px-4 py-1 text-[14px] text-gray-700 hover:bg-gray-100">SGD
+                                    </span>
+                                    <span
+                                        onclick="document.getElementById('currency').value='AED'; this.closest('form').submit();"
+                                        @click="$dispatch('dropitemchange', { close: true });"
+                                        class="block cursor-pointer px-4 py-1 text-[14px] text-gray-700 hover:bg-gray-100">AED
+                                    </span>
+                                    <span
+                                        onclick="document.getElementById('currency').value='SEK'; this.closest('form').submit();"
+                                        @click="$dispatch('dropitemchange', { close: true });"
+                                        class="block cursor-pointer px-4 py-1 text-[14px] text-gray-700 hover:bg-gray-100">SEK
+                                    </span>
+                                    <span
+                                        onclick="document.getElementById('currency').value='DKK'; this.closest('form').submit();"
+                                        @click="$dispatch('dropitemchange', { close: true });"
+                                        class="block cursor-pointer px-4 py-1 text-[14px] text-gray-700 hover:bg-gray-100">DKK
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </form>
+
+                </div>
+            </div>
+        </div>
+
+        <div class="navigation py-[15px]">
+            <div class="container flex items-center justify-between px-0">
+                <div class="left-side lg:flex lg:flex-1">
+
+                    <nav class="th-menu">
+                        <ul>
+                            <li>
+                                <a class='hover:text-primary' href="https://tourhopers.com/about-us"
+                                    title="About Us">About Us</a>
+                            </li>
+                            <li>
+                                <a class='hover:text-primary' href="https://tourhopers.com/contact"
+                                    title="Contact Us">Contact Us</a>
+                            </li>
+                            <li class="th-dropdown">
+                                <a class='hover:text-primary' href="#" title="Top Places">Top Places</a>
+                                <div class="mega-menu">
+                                    <div class="grid grid-cols-12 gap-4">
+                                        <div class="col-span-full lg:col-span-3">
+                                            <a class="th-timeline gap-3 font-semibold">
+                                                <svg width="16" height="16" viewBox="0 0 0.48 0.48" fill="#da0f10"
+                                                    version="1.2" baseProfile="tiny" xmlns="http://www.w3.org/2000/svg">
+                                                    <path
+                                                        d="M.353.106a.16.16 0 0 0-.226 0 .156.156 0 0 0 0 .223L.24.44.353.329a.156.156 0 0 0 0-.223M.24.27A.05.05 0 0 1 .205.255a.05.05 0 0 1 0-.071Q.22.17.24.169C.26.168.266.174.275.184a.05.05 0 0 1 0 .071A.05.05 0 0 1 .24.27" />
+                                                </svg>United States</a>
+                                            <ul>
+                                                <li><a href="https://tourhopers.com/places/united-states/san-francisco"
+                                                        title="San Francisco">San Francisco</a></li>
+                                            </ul>
+                                        </div>
+                                        <div class="col-span-full lg:col-span-3">
+                                            <a class="th-timeline gap-3 font-semibold">
+                                                <svg width="16" height="16" viewBox="0 0 0.48 0.48" fill="#da0f10"
+                                                    version="1.2" baseProfile="tiny" xmlns="http://www.w3.org/2000/svg">
+                                                    <path
+                                                        d="M.353.106a.16.16 0 0 0-.226 0 .156.156 0 0 0 0 .223L.24.44.353.329a.156.156 0 0 0 0-.223M.24.27A.05.05 0 0 1 .205.255a.05.05 0 0 1 0-.071Q.22.17.24.169C.26.168.266.174.275.184a.05.05 0 0 1 0 .071A.05.05 0 0 1 .24.27" />
+                                                </svg>United Kingdom</a>
+                                            <ul>
+                                                <li><a href="https://tourhopers.com/places/united-kingdom/london"
+                                                        title="London">London</a></li>
+                                                <li><a href="https://tourhopers.com/places/united-kingdom/york"
+                                                        title="York">York</a></li>
+                                            </ul>
+                                        </div>
+                                        <div class="col-span-full lg:col-span-3">
+                                            <a class="th-timeline gap-3 font-semibold">
+                                                <svg width="16" height="16" viewBox="0 0 0.48 0.48" fill="#da0f10"
+                                                    version="1.2" baseProfile="tiny" xmlns="http://www.w3.org/2000/svg">
+                                                    <path
+                                                        d="M.353.106a.16.16 0 0 0-.226 0 .156.156 0 0 0 0 .223L.24.44.353.329a.156.156 0 0 0 0-.223M.24.27A.05.05 0 0 1 .205.255a.05.05 0 0 1 0-.071Q.22.17.24.169C.26.168.266.174.275.184a.05.05 0 0 1 0 .071A.05.05 0 0 1 .24.27" />
+                                                </svg>United Arab Emirates</a>
+                                            <ul>
+                                                <li><a href="https://tourhopers.com/places/united-arab-emirates/dubai"
+                                                        title="Dubai">Dubai</a></li>
+                                            </ul>
+                                        </div>
+                                        <div class="col-span-full lg:col-span-3">
+                                            <a class="th-timeline gap-3 font-semibold">
+                                                <svg width="16" height="16" viewBox="0 0 0.48 0.48" fill="#da0f10"
+                                                    version="1.2" baseProfile="tiny" xmlns="http://www.w3.org/2000/svg">
+                                                    <path
+                                                        d="M.353.106a.16.16 0 0 0-.226 0 .156.156 0 0 0 0 .223L.24.44.353.329a.156.156 0 0 0 0-.223M.24.27A.05.05 0 0 1 .205.255a.05.05 0 0 1 0-.071Q.22.17.24.169C.26.168.266.174.275.184a.05.05 0 0 1 0 .071A.05.05 0 0 1 .24.27" />
+                                                </svg>France</a>
+                                            <ul>
+                                                <li><a href="https://tourhopers.com/places/france/paris"
+                                                        title="Paris">Paris</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+                            <div class="block lg:hidden cancel-btn">
+                                <svg class="cancel-btn" xmlns="http://www.w3.org/2000/svg" height="20" width="20"
+                                    viewBox="0 0 384 512">
+                                    <path
+                                        d="M342.6 150.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L192 210.7 86.6 105.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L146.7 256 41.4 361.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L192 301.3l105.4 105.3c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L237.3 256z" />
+                                </svg>
+                            </div>
+                        </ul>
+                    </nav>
+
+                    <div class="block lg:hidden th-menu-toggle-btn">
+                        <svg fill="#000" width="15" height="15" viewBox="0 0 512 512"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M0 96C0 78.3 14.3 64 32 64H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32C14.3 128 0 113.7 0 96zM64 256c0-17.7 14.3-32 32-32H480c17.7 0 32 14.3 32 32s-14.3 32-32 32H96c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32H32c-17.7 0-32-14.3-32-32s14.3-32 32-32H416c17.7 0 32 14.3 32 32z">
+                            </path>
+                        </svg>
+                    </div>
+
+                </div>
+
+                <div id="logo-shadow-box" class="text-center">
+                    <a href="https://tourhopers.com" class="text-black hover:text-primary mx-auto"
+                        href="https://tourhopers.com/" rel="home" aria-current="page">
+                        <img src="./assets/images/logo.svg" alt="Tourhopers"
+                            class="w-[65%] mx-auto md:ml-auto lg:mx-0 lg:w-[100%]" />
+
+                    </a>
+                </div>
+
+                <div class="right-side flex items-center gap-4 lg:gap-0 lg:flex-1 lg:justify-end">
+
+                    <div x-data="{open:false}" @dropitemchange="open = !$event.detail.close"
+                        @click.outside="open = false"
+                        class="relative inline-block text-left w-full hidden md:block lg:hidden">
+                        <button type="button" id="site-dropdown" @click="open = !open"
+                            class="dropdown-toggle inline-flex rounded-md items-center bg-gray-50 px-2 py-1 text-xs font-medium text-gray-600 ring-1 ring-gray-500/10 ring-inset"
+                            :aria-expanded="open" aria-haspopup="true">
+                            <span>Account</span>
+                            <svg class="absolute top-[10px] right-[5px] animate-spin h-5 w-5 hidden"
+                                xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                                <circle class="opacity-25" cx="12" cy="12" r="10" stroke="#000" stroke-width="4" />
+                                <path class="opacity-75" fill="#000"
+                                    d="M4 12a8 8 0 0 1 8-8V0C5.373 0 0 5.373 0 12zm2 5.291A7.96 7.96 0 0 1 4 12H0c0 3.042 1.135 5.824 3 7.938z" />
+                            </svg>
+                            <svg :class="{'rotate-180' : open}"
+                                class="flex-shrink-0 ml-2 size-4 text-gray-400 transition-transform duration-300"
+                                viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                                <path fill-rule="evenodd"
+                                    d="M5.22 8.22a.75.75 0 0 1 1.06 0L10 11.94l3.72-3.72a.75.75 0 1 1 1.06 1.06l-4.25 4.25a.75.75 0 0 1-1.06 0L5.22 9.28a.75.75 0 0 1 0-1.06"
+                                    clip-rule="evenodd" />
+                            </svg>
+                        </button>
+
+                        <div x-show="open" x-cloak x-transition
+                            class="absolute dropdown-menu right-0 z-10 mt-2 w-full origin-top-right rounded-md bg-white shadow-lg ring-1 ring-black/5 focus:outline-none"
+                            aria-orientation="vertical" aria-labelledby="site-dropdown" tabindex="-1"
+                            @keydown.escape.window="open = false">
+                            <div class="p-2" role="none">
+                                <a href="https://tourhopers.com/login"
+                                    class="block px-4 py-1 text-[14px] text-gray-700 hover:bg-gray-100">Login</a>
+                                <a href="https://tourhopers.com/register"
+                                    class="block px-4 py-1 text-[14px] text-gray-700 hover:bg-gray-100">Register</a>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <form action="https://tourhopers.com/set-pref-currency" method="POST">
+
+                        <input type="hidden" name="_token" value="AoZ8ztP6gyhm22bYEMhnIiaZeZh0ljStXYX3WPhm"
+                            autocomplete="off">
+                        <input type="hidden" name="currency" id="currency" />
+
+                        <div x-data="{open:false}" @dropitemchange="open = !$event.detail.close"
+                            @click.outside="open = false"
+                            class="relative inline-block text-left w-full hidden md:block lg:hidden">
+                            <button type="button" id="site-dropdown" @click="open = !open"
+                                class="dropdown-toggle inline-flex rounded-md items-center bg-gray-50 px-2 py-1 text-xs font-medium text-gray-600 ring-1 ring-gray-500/10 ring-inset"
+                                :aria-expanded="open" aria-haspopup="true">
+                                INR (₹)
+                                <svg class="absolute top-[10px] right-[5px] animate-spin h-5 w-5 hidden"
+                                    xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                                    <circle class="opacity-25" cx="12" cy="12" r="10" stroke="#000" stroke-width="4" />
+                                    <path class="opacity-75" fill="#000"
+                                        d="M4 12a8 8 0 0 1 8-8V0C5.373 0 0 5.373 0 12zm2 5.291A7.96 7.96 0 0 1 4 12H0c0 3.042 1.135 5.824 3 7.938z" />
+                                </svg>
+                                <svg :class="{'rotate-180' : open}"
+                                    class="flex-shrink-0 ml-2 size-4 text-gray-400 transition-transform duration-300"
+                                    viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                                    <path fill-rule="evenodd"
+                                        d="M5.22 8.22a.75.75 0 0 1 1.06 0L10 11.94l3.72-3.72a.75.75 0 1 1 1.06 1.06l-4.25 4.25a.75.75 0 0 1-1.06 0L5.22 9.28a.75.75 0 0 1 0-1.06"
+                                        clip-rule="evenodd" />
+                                </svg>
+                            </button>
+
+                            <div x-show="open" x-cloak x-transition
+                                class="absolute dropdown-menu right-0 z-10 mt-2 w-full origin-top-right rounded-md bg-white shadow-lg ring-1 ring-black/5 focus:outline-none"
+                                aria-orientation="vertical" aria-labelledby="site-dropdown" tabindex="-1"
+                                @keydown.escape.window="open = false">
+                                <div class="p-2" role="none">
+                                    <span
+                                        onclick="document.getElementById('currency').value='INR'; this.closest('form').submit();"
+                                        @click="$dispatch('dropitemchange', { close: true });"
+                                        class="block cursor-pointer px-4 py-1 text-[14px] text-gray-700 hover:bg-gray-100">INR
+                                    </span>
+                                    <span
+                                        onclick="document.getElementById('currency').value='GBP'; this.closest('form').submit();"
+                                        @click="$dispatch('dropitemchange', { close: true });"
+                                        class="block cursor-pointer px-4 py-1 text-[14px] text-gray-700 hover:bg-gray-100">GBP
+                                    </span>
+                                    <span
+                                        onclick="document.getElementById('currency').value='USD'; this.closest('form').submit();"
+                                        @click="$dispatch('dropitemchange', { close: true });"
+                                        class="block cursor-pointer px-4 py-1 text-[14px] text-gray-700 hover:bg-gray-100">USD
+                                    </span>
+                                    <span
+                                        onclick="document.getElementById('currency').value='EUR'; this.closest('form').submit();"
+                                        @click="$dispatch('dropitemchange', { close: true });"
+                                        class="block cursor-pointer px-4 py-1 text-[14px] text-gray-700 hover:bg-gray-100">EUR
+                                    </span>
+                                    <span
+                                        onclick="document.getElementById('currency').value='AUD'; this.closest('form').submit();"
+                                        @click="$dispatch('dropitemchange', { close: true });"
+                                        class="block cursor-pointer px-4 py-1 text-[14px] text-gray-700 hover:bg-gray-100">AUD
+                                    </span>
+                                    <span
+                                        onclick="document.getElementById('currency').value='CAD'; this.closest('form').submit();"
+                                        @click="$dispatch('dropitemchange', { close: true });"
+                                        class="block cursor-pointer px-4 py-1 text-[14px] text-gray-700 hover:bg-gray-100">CAD
+                                    </span>
+                                    <span
+                                        onclick="document.getElementById('currency').value='NZD'; this.closest('form').submit();"
+                                        @click="$dispatch('dropitemchange', { close: true });"
+                                        class="block cursor-pointer px-4 py-1 text-[14px] text-gray-700 hover:bg-gray-100">NZD
+                                    </span>
+                                    <span
+                                        onclick="document.getElementById('currency').value='HKD'; this.closest('form').submit();"
+                                        @click="$dispatch('dropitemchange', { close: true });"
+                                        class="block cursor-pointer px-4 py-1 text-[14px] text-gray-700 hover:bg-gray-100">HKD
+                                    </span>
+                                    <span
+                                        onclick="document.getElementById('currency').value='ZAR'; this.closest('form').submit();"
+                                        @click="$dispatch('dropitemchange', { close: true });"
+                                        class="block cursor-pointer px-4 py-1 text-[14px] text-gray-700 hover:bg-gray-100">ZAR
+                                    </span>
+                                    <span
+                                        onclick="document.getElementById('currency').value='SGD'; this.closest('form').submit();"
+                                        @click="$dispatch('dropitemchange', { close: true });"
+                                        class="block cursor-pointer px-4 py-1 text-[14px] text-gray-700 hover:bg-gray-100">SGD
+                                    </span>
+                                    <span
+                                        onclick="document.getElementById('currency').value='AED'; this.closest('form').submit();"
+                                        @click="$dispatch('dropitemchange', { close: true });"
+                                        class="block cursor-pointer px-4 py-1 text-[14px] text-gray-700 hover:bg-gray-100">AED
+                                    </span>
+                                    <span
+                                        onclick="document.getElementById('currency').value='SEK'; this.closest('form').submit();"
+                                        @click="$dispatch('dropitemchange', { close: true });"
+                                        class="block cursor-pointer px-4 py-1 text-[14px] text-gray-700 hover:bg-gray-100">SEK
+                                    </span>
+                                    <span
+                                        onclick="document.getElementById('currency').value='DKK'; this.closest('form').submit();"
+                                        @click="$dispatch('dropitemchange', { close: true });"
+                                        class="block cursor-pointer px-4 py-1 text-[14px] text-gray-700 hover:bg-gray-100">DKK
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </form>
+
+                    <span class="block lg:hidden cart-icon relative me-4 cursor-pointer open-cart">
+                        <svg width="20" height="20" viewBox="0 0 0.6 0.6" xmlns="http://www.w3.org/2000/svg">
+                            <path fill-rule="evenodd" clip-rule="evenodd"
+                                d="M.218.35A.03.03 0 0 1 .24.337h.171A.05.05 0 0 0 .455.311L.54.158A.03.03 0 0 0 .543.142.025.025 0 0 0 .525.1H.148L.144.091A.05.05 0 0 0 .098.063H.073a.025.025 0 0 0 0 .05h.006q.02.001.028.017l.071.149a.05.05 0 0 1-.001.046L.154.363a.05.05 0 0 0 .044.074h.275a.025.025 0 1 0 0-.05H.24A.025.025 0 0 1 .218.35M.426.261.488.15H.171l.052.109a.05.05 0 0 0 .045.029h.114A.05.05 0 0 0 .426.262"
+                                fill="#000" />
+                            <path
+                                d="M.198.463c-.028 0-.05.023-.05.05s.022.05.05.05.05-.023.05-.05-.023-.05-.05-.05m.25 0c-.028 0-.05.023-.05.05s.022.05.05.05.05-.023.05-.05-.023-.05-.05-.05"
+                                fill="#000" />
+                        </svg>
+
+                        <span
+                            class="absolute top-[5px] right-[-25px] w-[20px] h-[20px] flex items-center justify-center text-white text-[13px] rounded-full transform -translate-x-1/2 -translate-y-1/2 text-center bg-primary">
+                            0
+                        </span>
+                    </span>
+
+
+                    <div class="block lg:hidden mob-search-btn">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path d="M7.333 12.667A5.333 5.333 0 1 0 7.333 2a5.333 5.333 0 0 0 0 10.667ZM14 14l-2.9-2.9"
+                                stroke-width="2" stroke="#000" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg>
+                    </div>
+
+                    <form id="searchTypehead"
+                        class="th-menu-search-form flex items-center justify-between  border border-[#e3e3e3] rounded-[4px] px-[15px] py-[8px]  lg:w-[77%]"
+                        action="https://tourhopers.com/search" role="search">
+                        <input class="w-full text-sm p-0 border-none typeahead" type="search"
+                            placeholder="Search Destinations" value="" name="s" title="Search for:" required="true" />
+
+                        <button type="submit" class="search-btn">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="fill-[#8f8f8f]" width="14" height="17"
+                                viewBox="0 0 14 17">
+                                <path
+                                    d="m13.809 12.104-2.727-2.726a.66.66 0 0 0-.464-.191h-.446A5.686 5.686 0 0 0 5.688 0a5.686 5.686 0 1 0 0 11.374 5.66 5.66 0 0 0 3.5-1.203v.446c0 .174.068.341.19.464l2.727 2.726a.653.653 0 0 0 .927 0l.774-.774a.66.66 0 0 0 .003-.93M5.688 9.187a3.5 3.5 0 0 1-3.5-3.5c0-1.933 1.564-3.5 3.5-3.5 1.933 0 3.5 1.564 3.5 3.5 0 1.933-1.565 3.5-3.5 3.5">
+                                </path>
+                            </svg>
+                        </button>
+                    </form>
+
+                </div>
+
+            </div>
+        </div>
+
+        <div wire:snapshot="{&quot;data&quot;:{&quot;products&quot;:[[],{&quot;s&quot;:&quot;arr&quot;}],&quot;productsCount&quot;:0},&quot;memo&quot;:{&quot;id&quot;:&quot;0g6LwONmNPG3gTvVAeqW&quot;,&quot;name&quot;:&quot;cart&quot;,&quot;path&quot;:&quot;places\/united-states\/san-francisco&quot;,&quot;method&quot;:&quot;GET&quot;,&quot;children&quot;:[],&quot;scripts&quot;:[],&quot;assets&quot;:[],&quot;errors&quot;:[],&quot;locale&quot;:&quot;en&quot;},&quot;checksum&quot;:&quot;65f25015d01b9c28f4bcfd1c2d1cb0ad6df91e68d81707cc16f9ee6818263cba&quot;}"
+            wire:effects="[]" wire:id="0g6LwONmNPG3gTvVAeqW" id="cart-panel" class="relative z-[999] hidden"
+            aria-labelledby="slide-over-title" role="dialog" aria-modal="true">
+            <div id="cart-backdrop" class="fixed inset-0 bg-gray-500/75 opacity-0 transition-opacity duration-500"
+                aria-hidden="true"></div>
+            <div class="fixed inset-0 overflow-hidden">
+                <div class="absolute inset-0 overflow-hidden">
+                    <div class=" fixed inset-y-0 right-0 flex max-w-full pl-10">
+                        <div id="cart-slide"
+                            class="pointer-events-auto w-screen max-w-md transform translate-x-full transition ease-in-out duration-500 sm:duration-700 bg-white shadow-xl flex flex-col">
+                            <div class="flex-1 overflow-y-auto px-4 py-6 sm:px-6">
+                                <div class="flex items-start justify-between">
+                                    <h2 class="text-lg font-medium text-gray-900" id="slide-over-title">Cart</h2>
+                                    <div class="ml-3 flex h-7 items-center">
+                                        <button id="close-cart" type="button"
+                                            class="relative -m-2 p-2 text-gray-400 hover:text-gray-500">
+                                            <span class="absolute -inset-0.5"></span>
+                                            <span class="sr-only">Close panel</span>
+                                            <svg class="size-6" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                                                stroke="currentColor" aria-hidden="true">
+                                                <path stroke-linecap="round" stroke-linejoin="round"
+                                                    d="M6 18 18 6M6 6l12 12" />
+                                            </svg>
+                                        </button>
+                                    </div>
+                                </div>
+
+                                <!--[if BLOCK]><![endif]-->
+                                <div
+                                    class="empty_state flex flex-col items-center gap-4 justify-center h-[500px] text-center">
+                                    <svg class="fill-primary" height="100" width="100"
+                                        xmlns="http://www.w3.org/2000/svg" viewBox="-15.05 -15.05 87.98 87.98"
+                                        xml:space="preserve">
+                                        <g stroke-width="0" />
+                                        <g stroke-linecap="round" stroke-linejoin="round" stroke="#CCC"
+                                            stroke-width=".463" />
+                                        <path
+                                            d="M26.853 36.45a1.875 1.875 0 0 0 2.058 1.673 1.875 1.875 0 0 0 1.672-2.058l-.865-8.367a1.875 1.875 0 0 0-3.73.385zm11.733 1.673q.098.01.195.01a1.875 1.875 0 0 0 1.863-1.683l.865-8.367a1.875 1.875 0 0 0-1.672-2.058 1.877 1.877 0 0 0-2.058 1.672l-.865 8.367a1.875 1.875 0 0 0 1.673 2.058m-14.518 8.15a5.81 5.81 0 0 0-5.803 5.803c0 3.202 2.603 5.805 5.803 5.805s5.803-2.605 5.803-5.805a5.81 5.81 0 0 0-5.803-5.803m0 7.858a2.057 2.057 0 0 1-2.053-2.055c0-1.132.922-2.053 2.053-2.053s2.053.922 2.053 2.053a2.057 2.057 0 0 1-2.053 2.055m19.36-7.858a5.81 5.81 0 0 0-5.803 5.803c0 3.202 2.603 5.805 5.803 5.805s5.805-2.605 5.805-5.805a5.81 5.81 0 0 0-5.805-5.803m0 7.858a2.057 2.057 0 0 1-2.053-2.055c0-1.132.922-2.053 2.053-2.053 1.133 0 2.055.922 2.055 2.053a2.057 2.057 0 0 1-2.055 2.055" />
+                                        <path
+                                            d="M54.645 19.77a1.88 1.88 0 0 0-1.483-.728H15.788l-1.57-6.035a1.875 1.875 0 0 0-1.815-1.403H4.718a1.875 1.875 0 0 0 0 3.75h6.235l1.557 5.987.027.1 5.79 22.262a1.875 1.875 0 0 0 1.815 1.403H47.36a1.875 1.875 0 0 0 1.815-1.403l5.803-22.312a1.88 1.88 0 0 0-.332-1.618m-8.735 21.585H21.59l-4.827-18.562h33.973zM26.388 13.213a1.87 1.87 0 0 0 1.325.548 1.875 1.875 0 0 0 1.325-3.202l-5.895-5.892a1.875 1.875 0 0 0-2.652 2.652zm13.405.548c.48 0 .96-.183 1.327-.55l5.888-5.893a1.875 1.875 0 0 0-.002-2.652 1.875 1.875 0 0 0-2.652.002l-5.887 5.894a1.875 1.875 0 0 0 1.327 3.2m-6.042-1.683a1.875 1.875 0 0 0 1.875-1.875l.002-8.328A1.875 1.875 0 0 0 33.755 0a1.875 1.875 0 0 0-1.875 1.875l-.002 8.328a1.875 1.875 0 0 0 1.875 1.875" />
+                                    </svg>
+                                    <div class="h5 font-head">Your Cart is Empty</div>
+                                    <p>Discover amazing tours and add them to your cart to start your journey!</p>
+                                    <a href="https://tourhopers.com" class="th-btn">Explore Tours</a>
+                                </div>
+                                <!--[if ENDBLOCK]><![endif]-->
+
+                                <!--[if BLOCK]><![endif]-->
+                                <!--[if ENDBLOCK]><![endif]-->
+                            </div>
+
+                            <!--[if BLOCK]><![endif]-->
+                            <!--[if ENDBLOCK]><![endif]-->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="country-page all-page">
+        <!-- Page Header -->
+        <div class="container th-con">
+            <div
+                class="grid grid-cols-12  item-center  text-white rounded-lg bg-sc rounded-[0_0_8px_8px] lg:rounded-[8px] world-map p-[15px] md:p-[35px] lg:p-[0px]">
+                <div class="col-span-full sm:col-span-12 lg:col-span-6 blog-header flex flex-col gap-3 !mb-0  lg:p-[45px]">
+
+
+                    <div id="breadcrumbs" class=" text-[#FFFFFFCC] flex flex-wrap items-center text-sm">
+                        <span class="flex items-center">
+                            <a href="https://tourhopers.com" class="hover:underline">Home</a>
+
+                            <span class="w-[10px] h-[10px] inline-block mx-[5px]"
+                                style="background: url('data:image/svg+xml,%3Csvg width=\'15\' height=\'15\' fill=\'%23fff\' viewBox=\'0 0 15 15\' data-name=\'Layer 1\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cpath d=\'m4.408 14.004 -0.604 -0.63L9.934 7.5 3.805 1.626l0.603 -0.63L11.195 7.5z\'/%3E%3C/svg%3E') no-repeat center;"></span>
+                        </span>
+                        <span class="flex items-center">
+                            <a href="https://tourhopers.com/places/united-states" class="hover:underline">United
+                                States</a>
+
+                            <span class="w-[10px] h-[10px] inline-block mx-[5px]"
+                                style="background: url('data:image/svg+xml,%3Csvg width=\'15\' height=\'15\' fill=\'%23fff\' viewBox=\'0 0 15 15\' data-name=\'Layer 1\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cpath d=\'m4.408 14.004 -0.604 -0.63L9.934 7.5 3.805 1.626l0.603 -0.63L11.195 7.5z\'/%3E%3C/svg%3E') no-repeat center;"></span>
+                        </span>
+                        <span>
+                            <span>San Francisco</sapn>
+                            </span>
+
+                    </div>
+
+                    <h1 class="text-[clamp(1.25rem,0.1339rem_+_2.9762vw,2.8125rem)] font-head">Best Places to Visit in
+                        London</h1>
+                    <p class="text-[#FFFFFFCC] !mb-0">Travio World curates the finest experience in Perth, Western
+                        Australia, which is the sunniest
+                        city in
+                        the country.
+                        Beyond the bustling streets and waterfront points, the city offers a getaway for true nature
+                        lovers.
+                        Surreal desert and snorkeling in rich marine points unfold a very distinctive experience.</p>
+
+                    <div class="head-rate flex flex-col gap-2">
+                        <div class="flex gap-2">
+                            <svg width="16" height="16" viewBox="0 0 17 17" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M9.39614 0.59C9.22614 0.23 8.86614 0 8.47214 0C8.07714 0 7.72114 0.23 7.54714 0.59L5.48414 4.934L0.874144 5.63C0.490144 5.69 0.169144 5.965 0.0501442 6.343C-0.0688558 6.721 0.0271442 7.137 0.304144 7.416L3.64814 10.8L2.85814 15.583C2.79414 15.976 2.95514 16.377 3.27214 16.61C3.59014 16.843 4.01014 16.873 4.35714 16.685L8.47514 14.437L12.5931 16.686C12.9391 16.873 13.3601 16.846 13.6771 16.61C13.9941 16.374 14.1561 15.976 14.0911 15.583L13.2991 10.8L16.6431 7.416C16.9191 7.137 17.0181 6.72 16.8961 6.343C16.8382 6.15957 16.7305 5.99582 16.585 5.86995C16.4395 5.74407 16.262 5.66101 16.0721 5.63L11.4601 4.934L9.39614 0.59Z"
+                                    fill="#F6911E" />
+                            </svg>
+                            <svg width="16" height="16" viewBox="0 0 17 17" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M9.39614 0.59C9.22614 0.23 8.86614 0 8.47214 0C8.07714 0 7.72114 0.23 7.54714 0.59L5.48414 4.934L0.874144 5.63C0.490144 5.69 0.169144 5.965 0.0501442 6.343C-0.0688558 6.721 0.0271442 7.137 0.304144 7.416L3.64814 10.8L2.85814 15.583C2.79414 15.976 2.95514 16.377 3.27214 16.61C3.59014 16.843 4.01014 16.873 4.35714 16.685L8.47514 14.437L12.5931 16.686C12.9391 16.873 13.3601 16.846 13.6771 16.61C13.9941 16.374 14.1561 15.976 14.0911 15.583L13.2991 10.8L16.6431 7.416C16.9191 7.137 17.0181 6.72 16.8961 6.343C16.8382 6.15957 16.7305 5.99582 16.585 5.86995C16.4395 5.74407 16.262 5.66101 16.0721 5.63L11.4601 4.934L9.39614 0.59Z"
+                                    fill="#F6911E" />
+                            </svg>
+                            <svg width="16" height="16" viewBox="0 0 17 17" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M9.39614 0.59C9.22614 0.23 8.86614 0 8.47214 0C8.07714 0 7.72114 0.23 7.54714 0.59L5.48414 4.934L0.874144 5.63C0.490144 5.69 0.169144 5.965 0.0501442 6.343C-0.0688558 6.721 0.0271442 7.137 0.304144 7.416L3.64814 10.8L2.85814 15.583C2.79414 15.976 2.95514 16.377 3.27214 16.61C3.59014 16.843 4.01014 16.873 4.35714 16.685L8.47514 14.437L12.5931 16.686C12.9391 16.873 13.3601 16.846 13.6771 16.61C13.9941 16.374 14.1561 15.976 14.0911 15.583L13.2991 10.8L16.6431 7.416C16.9191 7.137 17.0181 6.72 16.8961 6.343C16.8382 6.15957 16.7305 5.99582 16.585 5.86995C16.4395 5.74407 16.262 5.66101 16.0721 5.63L11.4601 4.934L9.39614 0.59Z"
+                                    fill="#F6911E" />
+                            </svg>
+                            <svg width="16" height="16" viewBox="0 0 17 17" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M9.39614 0.59C9.22614 0.23 8.86614 0 8.47214 0C8.07714 0 7.72114 0.23 7.54714 0.59L5.48414 4.934L0.874144 5.63C0.490144 5.69 0.169144 5.965 0.0501442 6.343C-0.0688558 6.721 0.0271442 7.137 0.304144 7.416L3.64814 10.8L2.85814 15.583C2.79414 15.976 2.95514 16.377 3.27214 16.61C3.59014 16.843 4.01014 16.873 4.35714 16.685L8.47514 14.437L12.5931 16.686C12.9391 16.873 13.3601 16.846 13.6771 16.61C13.9941 16.374 14.1561 15.976 14.0911 15.583L13.2991 10.8L16.6431 7.416C16.9191 7.137 17.0181 6.72 16.8961 6.343C16.8382 6.15957 16.7305 5.99582 16.585 5.86995C16.4395 5.74407 16.262 5.66101 16.0721 5.63L11.4601 4.934L9.39614 0.59Z"
+                                    fill="#F6911E" />
+                            </svg>
+                            <svg width="16" height="16" viewBox="0 0 17 17" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M9.39614 0.59C9.22614 0.23 8.86614 0 8.47214 0C8.07714 0 7.72114 0.23 7.54714 0.59L5.48414 4.934L0.874144 5.63C0.490144 5.69 0.169144 5.965 0.0501442 6.343C-0.0688558 6.721 0.0271442 7.137 0.304144 7.416L3.64814 10.8L2.85814 15.583C2.79414 15.976 2.95514 16.377 3.27214 16.61C3.59014 16.843 4.01014 16.873 4.35714 16.685L8.47514 14.437L12.5931 16.686C12.9391 16.873 13.3601 16.846 13.6771 16.61C13.9941 16.374 14.1561 15.976 14.0911 15.583L13.2991 10.8L16.6431 7.416C16.9191 7.137 17.0181 6.72 16.8961 6.343C16.8382 6.15957 16.7305 5.99582 16.585 5.86995C16.4395 5.74407 16.262 5.66101 16.0721 5.63L11.4601 4.934L9.39614 0.59Z"
+                                    fill="#F6911E" />
+                            </svg>
+
+                        </div>
+                        <span>4.6 (72 Reviews)</span>
+                    </div>
+
+
+                </div>
+                <div class="col-span-full sm:col-span-12 lg:col-span-6 lg:pr-[30px]">
+                    <div class="flex md:justify-center lg:justify-end">
+                        <img src="./assets/images/map.png" alt="map" class="mt-auto map ">
+                        <img src="./assets/images/Hero-img.png" alt="hero-bg" class="hero-img">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="container mb-5 th-con">
+            <div class="flex flex-col items-center justify-center capitalize mb-[18px]">
+                <div class="font-subhead text-[18px] text-primary text-center">Top Destinations</div>
+                <h2 class="text-center h2">London Tours &amp; Activities</h2>
+            </div>
+            <div class="flex flex-1 flex-wrap gap-3 gap-y-8 sm:gap-y-10">
+                <div class="w-full md:w-[48%] lg:flex-1">
+                    <div
+                        class="th-travel-card th-cust flex flex-col gap-4 h-full  border border-[#E8E8E8] rounded-[4px] p-[14px] relative">
+                        <div class="img-placeholder">
+                            <a href="https://tourhopers.com/blog/japan-where-tradition-meets-modern-tranquility">
+                                <img src="https://tourhopers.com/storage/blog/images/image4.jpg" alt=""
+                                    class="rounded-[4px]">
+                            </a>
+                        </div>
+
+
+                        <div class="th-card-content flex flex-col gap-3">
+
+                            <div
+                                class="flex gap-1 items-center bg-[#FFC300] px-2 p-1  rounded-[50px] absolute top-[25px] right-[25px] text-[12px]">
+                                <svg width="16" height="16" viewBox="0 0 14 13" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M9.0466 12.2746C8.92811 12.2746 8.79481 12.2534 8.64669 12.2111C8.49858 12.1688 8.33566 12.0968 8.15792 11.9953L6.93917 11.2716C6.89686 11.2462 6.83338 11.2335 6.74874 11.2335C6.66411 11.2335 6.60063 11.2462 6.55831 11.2716L5.33957 11.9953C4.95871 12.2238 4.64979 12.319 4.41281 12.2809C4.17583 12.2428 4.00656 12.1857 3.90499 12.1095C3.79497 12.0333 3.68706 11.8873 3.58126 11.6715C3.47547 11.4557 3.47335 11.132 3.57492 10.7003L3.85421 9.4435C3.86268 9.39272 3.85633 9.32924 3.83517 9.25307C3.81401 9.1769 3.7865 9.12188 3.75265 9.08803L2.74972 8.0851C2.47889 7.81427 2.33078 7.56671 2.30539 7.34242C2.27999 7.11814 2.28423 6.94675 2.31808 6.82826C2.3604 6.70977 2.45561 6.56801 2.60372 6.40297C2.75184 6.23793 3.01209 6.12156 3.38449 6.05385L4.67941 5.83803C4.73019 5.82957 4.7852 5.80418 4.84445 5.76186C4.90369 5.71954 4.94178 5.67722 4.95871 5.6349L5.68234 4.20033C5.85161 3.85333 6.03992 3.63328 6.24728 3.54018C6.45464 3.44708 6.62179 3.40053 6.74874 3.40053C6.86723 3.40053 7.03016 3.44496 7.23751 3.53383C7.44487 3.6227 7.63742 3.84487 7.81515 4.20033L8.52609 5.6349C8.55148 5.67722 8.5938 5.71954 8.65304 5.76186C8.71229 5.80418 8.76307 5.82957 8.80539 5.83803L10.1003 6.05385C10.4727 6.1131 10.733 6.22735 10.8811 6.39662C11.0292 6.56589 11.1244 6.70977 11.1667 6.82826C11.2006 6.94675 11.2048 7.11814 11.1794 7.34242C11.154 7.56671 11.0059 7.81427 10.7351 8.0851L9.73214 9.08803C9.69829 9.12188 9.67078 9.1769 9.64962 9.25307C9.62846 9.32924 9.62212 9.39272 9.63058 9.4435L9.92257 10.6876C10.0157 11.1277 10.0093 11.4536 9.90353 11.6652C9.79774 11.8768 9.69406 12.0206 9.59249 12.0968C9.54171 12.1391 9.46977 12.1793 9.37667 12.2174C9.28358 12.2555 9.17355 12.2746 9.0466 12.2746ZM6.74874 10.421C6.85877 10.421 6.96668 10.4337 7.07247 10.4591C7.17827 10.4845 7.27348 10.5226 7.35812 10.5734L8.56417 11.297C8.72498 11.3901 8.85193 11.443 8.94503 11.4557C9.03813 11.4684 9.09315 11.4663 9.11007 11.4494C9.13546 11.4324 9.15662 11.3774 9.17355 11.2843C9.19048 11.1912 9.17778 11.0558 9.13546 10.8781L8.84347 9.63393C8.80115 9.44773 8.81173 9.24884 8.87521 9.03725C8.93869 8.82566 9.0339 8.65639 9.16085 8.52944L10.1765 7.51381C10.278 7.41225 10.3415 7.3255 10.3669 7.25356C10.3923 7.18162 10.4008 7.12872 10.3923 7.09487C10.3838 7.05255 10.3457 7.01023 10.278 6.96791C10.2103 6.9256 10.1045 6.89174 9.96066 6.86635L8.66574 6.65053C8.49647 6.62514 8.32931 6.55108 8.16427 6.42836C7.99923 6.30564 7.87863 6.16811 7.80246 6.01576L7.07882 4.58119C7.01958 4.4627 6.95822 4.37384 6.89474 4.31459C6.83126 4.25535 6.7826 4.22573 6.74874 4.22573C6.70643 4.22573 6.65353 4.25323 6.59005 4.30824C6.52658 4.36326 6.46522 4.45424 6.40597 4.58119L5.68234 6.01576C5.60617 6.16811 5.48556 6.30564 5.32052 6.42836C5.15548 6.55108 4.98833 6.62514 4.81906 6.65053L3.52414 6.86635C3.38025 6.89174 3.27446 6.9256 3.20675 6.96791C3.13904 7.01023 3.10096 7.05255 3.09249 7.09487C3.08403 7.12872 3.09461 7.18162 3.12423 7.25356C3.15386 7.3255 3.21945 7.41225 3.32101 7.51381L4.32394 8.52944C4.45936 8.65639 4.55669 8.82778 4.61593 9.0436C4.67518 9.25942 4.68364 9.45619 4.64132 9.63393L4.34933 10.8908C4.31548 11.0685 4.3049 11.2039 4.31759 11.297C4.33029 11.3901 4.34933 11.4409 4.37472 11.4494C4.39165 11.4663 4.44666 11.4684 4.53976 11.4557C4.63286 11.443 4.75981 11.3901 4.92062 11.297L6.12667 10.5734C6.21977 10.5226 6.31922 10.4845 6.42501 10.4591C6.53081 10.4337 6.63872 10.421 6.74874 10.421ZM3.49874 5.27944C3.38872 5.27944 3.2935 5.23923 3.2131 5.15883C3.1327 5.07843 3.09249 4.98321 3.09249 4.87319V1.07729C3.09249 0.967261 3.1327 0.872046 3.2131 0.791643C3.2935 0.71124 3.38872 0.671038 3.49874 0.671038C3.60877 0.671038 3.70399 0.71124 3.78439 0.791643C3.86479 0.872046 3.90499 0.967261 3.90499 1.07729V4.87319C3.90499 4.98321 3.86479 5.07843 3.78439 5.15883C3.70399 5.23923 3.60877 5.27944 3.49874 5.27944ZM9.99874 5.27944C9.88872 5.27944 9.7935 5.23923 9.7131 5.15883C9.6327 5.07843 9.59249 4.98321 9.59249 4.87319V1.07729C9.59249 0.967261 9.6327 0.872046 9.7131 0.791643C9.7935 0.71124 9.88872 0.671038 9.99874 0.671038C10.1088 0.671038 10.204 0.71124 10.2844 0.791643C10.3648 0.872046 10.405 0.967261 10.405 1.07729V4.87319C10.405 4.98321 10.3648 5.07843 10.2844 5.15883C10.204 5.23923 10.1088 5.27944 9.99874 5.27944ZM6.74874 2.57533C6.63872 2.57533 6.5435 2.53513 6.4631 2.45473C6.3827 2.37433 6.34249 2.27911 6.34249 2.16908V1.07729C6.34249 0.967261 6.3827 0.872046 6.4631 0.791643C6.5435 0.71124 6.63872 0.671038 6.74874 0.671038C6.85877 0.671038 6.95399 0.71124 7.03439 0.791643C7.11479 0.872046 7.15499 0.967261 7.15499 1.07729V2.16908C7.15499 2.27911 7.11479 2.37433 7.03439 2.45473C6.95399 2.53513 6.85877 2.57533 6.74874 2.57533Z"
+                                        fill="black" />
+                                </svg>
+
+                                Save 10%
+                            </div>
+
+
+
+                            <a href="#">
+                                <div class="flex items-center gap-1">
+                                    <svg width="16" height="16" viewBox="0 0 14 18" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path fill-rule="evenodd" clip-rule="evenodd"
+                                            d="M1.55129 11.5016L6.75 18L11.9487 11.5016C12.9529 10.2464 13.5 8.68673 13.5 7.07924V6.75C13.5 3.02208 10.4779 0 6.75 0C3.02208 0 0 3.02208 0 6.75V7.07924C0 8.68673 0.547088 10.2464 1.55129 11.5016ZM6.75 9C7.99264 9 9 7.99264 9 6.75C9 5.50736 7.99264 4.5 6.75 4.5C5.50736 4.5 4.5 5.50736 4.5 6.75C4.5 7.99264 5.50736 9 6.75 9Z"
+                                            fill="#FA420C" />
+                                    </svg>
+                                    <span class="text-[14px] text-[#4E5561]">London</span>
+                                </div>
+                            </a>
+
+                            <a href="https://tourhopers.com/blog/japan-where-tradition-meets-modern-tranquility"
+                                class="th-title font-head hover:underline line-clamp-2 text-[18px]">Japan
+                                – Where
+                                Tradition Meets Modern Tranquility-</a>
+
+                            <div class="flex flex-col">
+                                <span>Per Person</span>
+                                <div>
+                                    <span class="text-[#FA420C] font-semibold text-xl">₹ 40,000</span> / <s
+                                        class="text-[#969AA2] font-semibold">
+                                        ₹60,000 </s>
+                                </div>
+                            </div>
+                            <a href="https://tourhopers.com/tour/big-bus-london-hop-on-hop-off"
+                                class="th-btn h-fit font-semibold">
+                                Book Now
+                                <svg width="12" height="12" viewBox="0 0 12 12" xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M1.081 2.637v-.98c0-.416.336-.752.75-.75L10.42.905c.415 0 .75.336.749.75v8.59a.747.747 0 0 1-.75.75h-.98a.75.75 0 0 1-.75-.767l.126-5.2-6.35 6.351a.75.75 0 0 1-1.061 0l-.707-.707a.75.75 0 0 1 0-1.06l6.35-6.351-5.199.126a.745.745 0 0 1-.767-.75">
+                                    </path>
+                                </svg>
+                            </a>
+
+                            <div class="card-seperator"></div>
+                            <div class="flex justify-between items-center">
+                                <span class="flex gap-2 items-center text-[14px]">
+                                    <div
+                                        class="tour-rating bg-[#0D4048] text-white py-[5px] px-[10px] rounded-[4px] text-[14px]">
+                                        5.0
+                                    </div>
+                                    Rating
+                                </span>
+                                <div class="flex items-center gap-2">
+
+                                    <div class="icon bg-[#D9EBEE] p-2 rounded-[50%]">
+                                        <svg width="18" height="18" viewBox="0 0 18 18" fill="none"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <g clip-path="url(#clip0_79_81)">
+                                                <path fill-rule="evenodd" clip-rule="evenodd"
+                                                    d="M7.07527 14.4794L8.03746 15.5006C8.5696 16.0653 9.4311 16.0653 9.96189 15.5006L10.9241 14.4794C9.8612 13.3513 8.13819 13.3513 7.07527 14.4794ZM3.22642 10.3945L5.15085 12.4369C7.27261 10.1836 10.7268 10.1836 12.8499 12.4369L14.7743 10.3945C11.5856 7.00876 6.41519 7.00876 3.22642 10.3945ZM17.6011 7.39301L16.6987 8.35068C12.4471 3.83834 5.5537 3.83834 1.30065 8.35068L0.39833 7.39301C-0.178724 6.78058 -0.120217 5.7668 0.518081 5.22515C5.46659 1.02912 12.5342 1.02912 17.4827 5.22515C18.121 5.7668 18.1781 6.78058 17.6011 7.39301Z"
+                                                    fill="#0D4048" />
+                                            </g>
+                                            <defs>
+                                                <clipPath id="clip0_79_81">
+                                                    <rect width="18" height="18" fill="white" />
+                                                </clipPath>
+                                            </defs>
+                                        </svg>
+
+                                    </div>
+
+
+                                    <div class="icon bg-[#D9EBEE] p-2 rounded-[50%]">
+                                        <svg width="18" height="18" viewBox="0 0 16 16" fill="none"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <path
+                                                d="M14.5638 14.1628C14.112 14.7904 13.4714 15.2721 12.724 15.5273C12.6901 15.543 12.6523 15.5508 12.6146 15.5508C12.5781 15.5508 12.5417 15.543 12.5078 15.5286V15.5365C12.5078 15.7917 12.2995 16 12.043 16H11.043C10.7878 16 10.5781 15.7917 10.5781 15.5365V8.35807C10.5781 8.10287 10.7865 7.89323 11.043 7.89323H12.043C12.2982 7.89323 12.5078 8.10156 12.5078 8.35807V8.40234C12.5417 8.38672 12.5781 8.37891 12.6146 8.37891C12.6432 8.37891 12.6719 8.38412 12.6979 8.39193V8.39323C13.2656 8.58203 13.7734 8.90365 14.1849 9.31901V7.70182C14.1849 5.76302 13.5352 4.10417 12.3867 2.9362L11.8776 3.69531C10.8424 2.55599 9.35156 1.83724 7.70052 1.83724C6.03906 1.83724 4.53776 2.5651 3.5026 3.71875L2.88672 2.96615C1.75391 4.12109 1.11198 5.75651 1.11198 7.70182V9.55729C1.55469 9.02604 2.14323 8.61719 2.8138 8.39453V8.39323C2.84115 8.38412 2.86979 8.37891 2.89714 8.37891C2.93359 8.37891 2.97135 8.38672 3.00391 8.40104V8.35677C3.00391 8.10156 3.21354 7.89193 3.46875 7.89193H4.46875C4.72396 7.89193 4.93359 8.10026 4.93359 8.35677V15.5352C4.93359 15.7904 4.72396 15.9987 4.46875 15.9987H3.46875C3.21354 15.9987 3.00391 15.7904 3.00391 15.5352V15.5273C2.97135 15.5417 2.9349 15.5495 2.89714 15.5495C2.85807 15.5495 2.82161 15.5404 2.78906 15.526C2.04167 15.2708 1.40104 14.7891 0.949219 14.1615C0.71224 13.8333 0.527344 13.4661 0.40625 13.0716H0V7.70182C0 5.58333 0.865886 3.65885 2.26172 2.26302C3.65755 0.867187 5.58333 0 7.70052 0C9.81901 0 11.7448 0.867188 13.1393 2.26172C14.5352 3.65755 15.401 5.58203 15.401 7.70052V13.0716H15.1055C14.987 13.4622 14.8021 13.832 14.5638 14.1628Z"
+                                                fill="#0D4048" />
+                                        </svg>
+
+
+                                    </div>
+
+
+                                    <div class="icon bg-[#D9EBEE] p-2 rounded-[50%]">
+                                        <svg width="18" height="18" viewBox="0 0 16 14" fill="none"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M4 1L0 0V13L4 14V1Z" fill="#0D4048" />
+                                            <path d="M16 1L12 0V13L16 14V1Z" fill="#0D4048" />
+                                            <path d="M10 0L6 1V14L10 13V0Z" fill="#0D4048" />
+                                        </svg>
+
+
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full md:w-[48%] lg:flex-1">
+                    <div
+                        class="th-travel-card th-cust flex flex-col gap-4 h-full  border border-[#E8E8E8] rounded-[4px] p-[14px] relative">
+                        <div class="img-placeholder">
+                            <a href="https://tourhopers.com/blog/japan-where-tradition-meets-modern-tranquility">
+                                <img src="https://tourhopers.com/storage/blog/images/image4.jpg" alt=""
+                                    class="rounded-[4px]">
+                            </a>
+                        </div>
+
+
+                        <div class="th-card-content flex flex-col gap-3">
+
+                            <div
+                                class="flex gap-1 items-center bg-[#FFC300] px-2 p-1  rounded-[50px] absolute top-[25px] right-[25px] text-[12px]">
+                                <svg width="16" height="16" viewBox="0 0 14 13" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M9.0466 12.2746C8.92811 12.2746 8.79481 12.2534 8.64669 12.2111C8.49858 12.1688 8.33566 12.0968 8.15792 11.9953L6.93917 11.2716C6.89686 11.2462 6.83338 11.2335 6.74874 11.2335C6.66411 11.2335 6.60063 11.2462 6.55831 11.2716L5.33957 11.9953C4.95871 12.2238 4.64979 12.319 4.41281 12.2809C4.17583 12.2428 4.00656 12.1857 3.90499 12.1095C3.79497 12.0333 3.68706 11.8873 3.58126 11.6715C3.47547 11.4557 3.47335 11.132 3.57492 10.7003L3.85421 9.4435C3.86268 9.39272 3.85633 9.32924 3.83517 9.25307C3.81401 9.1769 3.7865 9.12188 3.75265 9.08803L2.74972 8.0851C2.47889 7.81427 2.33078 7.56671 2.30539 7.34242C2.27999 7.11814 2.28423 6.94675 2.31808 6.82826C2.3604 6.70977 2.45561 6.56801 2.60372 6.40297C2.75184 6.23793 3.01209 6.12156 3.38449 6.05385L4.67941 5.83803C4.73019 5.82957 4.7852 5.80418 4.84445 5.76186C4.90369 5.71954 4.94178 5.67722 4.95871 5.6349L5.68234 4.20033C5.85161 3.85333 6.03992 3.63328 6.24728 3.54018C6.45464 3.44708 6.62179 3.40053 6.74874 3.40053C6.86723 3.40053 7.03016 3.44496 7.23751 3.53383C7.44487 3.6227 7.63742 3.84487 7.81515 4.20033L8.52609 5.6349C8.55148 5.67722 8.5938 5.71954 8.65304 5.76186C8.71229 5.80418 8.76307 5.82957 8.80539 5.83803L10.1003 6.05385C10.4727 6.1131 10.733 6.22735 10.8811 6.39662C11.0292 6.56589 11.1244 6.70977 11.1667 6.82826C11.2006 6.94675 11.2048 7.11814 11.1794 7.34242C11.154 7.56671 11.0059 7.81427 10.7351 8.0851L9.73214 9.08803C9.69829 9.12188 9.67078 9.1769 9.64962 9.25307C9.62846 9.32924 9.62212 9.39272 9.63058 9.4435L9.92257 10.6876C10.0157 11.1277 10.0093 11.4536 9.90353 11.6652C9.79774 11.8768 9.69406 12.0206 9.59249 12.0968C9.54171 12.1391 9.46977 12.1793 9.37667 12.2174C9.28358 12.2555 9.17355 12.2746 9.0466 12.2746ZM6.74874 10.421C6.85877 10.421 6.96668 10.4337 7.07247 10.4591C7.17827 10.4845 7.27348 10.5226 7.35812 10.5734L8.56417 11.297C8.72498 11.3901 8.85193 11.443 8.94503 11.4557C9.03813 11.4684 9.09315 11.4663 9.11007 11.4494C9.13546 11.4324 9.15662 11.3774 9.17355 11.2843C9.19048 11.1912 9.17778 11.0558 9.13546 10.8781L8.84347 9.63393C8.80115 9.44773 8.81173 9.24884 8.87521 9.03725C8.93869 8.82566 9.0339 8.65639 9.16085 8.52944L10.1765 7.51381C10.278 7.41225 10.3415 7.3255 10.3669 7.25356C10.3923 7.18162 10.4008 7.12872 10.3923 7.09487C10.3838 7.05255 10.3457 7.01023 10.278 6.96791C10.2103 6.9256 10.1045 6.89174 9.96066 6.86635L8.66574 6.65053C8.49647 6.62514 8.32931 6.55108 8.16427 6.42836C7.99923 6.30564 7.87863 6.16811 7.80246 6.01576L7.07882 4.58119C7.01958 4.4627 6.95822 4.37384 6.89474 4.31459C6.83126 4.25535 6.7826 4.22573 6.74874 4.22573C6.70643 4.22573 6.65353 4.25323 6.59005 4.30824C6.52658 4.36326 6.46522 4.45424 6.40597 4.58119L5.68234 6.01576C5.60617 6.16811 5.48556 6.30564 5.32052 6.42836C5.15548 6.55108 4.98833 6.62514 4.81906 6.65053L3.52414 6.86635C3.38025 6.89174 3.27446 6.9256 3.20675 6.96791C3.13904 7.01023 3.10096 7.05255 3.09249 7.09487C3.08403 7.12872 3.09461 7.18162 3.12423 7.25356C3.15386 7.3255 3.21945 7.41225 3.32101 7.51381L4.32394 8.52944C4.45936 8.65639 4.55669 8.82778 4.61593 9.0436C4.67518 9.25942 4.68364 9.45619 4.64132 9.63393L4.34933 10.8908C4.31548 11.0685 4.3049 11.2039 4.31759 11.297C4.33029 11.3901 4.34933 11.4409 4.37472 11.4494C4.39165 11.4663 4.44666 11.4684 4.53976 11.4557C4.63286 11.443 4.75981 11.3901 4.92062 11.297L6.12667 10.5734C6.21977 10.5226 6.31922 10.4845 6.42501 10.4591C6.53081 10.4337 6.63872 10.421 6.74874 10.421ZM3.49874 5.27944C3.38872 5.27944 3.2935 5.23923 3.2131 5.15883C3.1327 5.07843 3.09249 4.98321 3.09249 4.87319V1.07729C3.09249 0.967261 3.1327 0.872046 3.2131 0.791643C3.2935 0.71124 3.38872 0.671038 3.49874 0.671038C3.60877 0.671038 3.70399 0.71124 3.78439 0.791643C3.86479 0.872046 3.90499 0.967261 3.90499 1.07729V4.87319C3.90499 4.98321 3.86479 5.07843 3.78439 5.15883C3.70399 5.23923 3.60877 5.27944 3.49874 5.27944ZM9.99874 5.27944C9.88872 5.27944 9.7935 5.23923 9.7131 5.15883C9.6327 5.07843 9.59249 4.98321 9.59249 4.87319V1.07729C9.59249 0.967261 9.6327 0.872046 9.7131 0.791643C9.7935 0.71124 9.88872 0.671038 9.99874 0.671038C10.1088 0.671038 10.204 0.71124 10.2844 0.791643C10.3648 0.872046 10.405 0.967261 10.405 1.07729V4.87319C10.405 4.98321 10.3648 5.07843 10.2844 5.15883C10.204 5.23923 10.1088 5.27944 9.99874 5.27944ZM6.74874 2.57533C6.63872 2.57533 6.5435 2.53513 6.4631 2.45473C6.3827 2.37433 6.34249 2.27911 6.34249 2.16908V1.07729C6.34249 0.967261 6.3827 0.872046 6.4631 0.791643C6.5435 0.71124 6.63872 0.671038 6.74874 0.671038C6.85877 0.671038 6.95399 0.71124 7.03439 0.791643C7.11479 0.872046 7.15499 0.967261 7.15499 1.07729V2.16908C7.15499 2.27911 7.11479 2.37433 7.03439 2.45473C6.95399 2.53513 6.85877 2.57533 6.74874 2.57533Z"
+                                        fill="black" />
+                                </svg>
+
+                                Save 10%
+                            </div>
+
+
+
+                            <a href="#">
+                                <div class="flex items-center gap-1">
+                                    <svg width="16" height="16" viewBox="0 0 14 18" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path fill-rule="evenodd" clip-rule="evenodd"
+                                            d="M1.55129 11.5016L6.75 18L11.9487 11.5016C12.9529 10.2464 13.5 8.68673 13.5 7.07924V6.75C13.5 3.02208 10.4779 0 6.75 0C3.02208 0 0 3.02208 0 6.75V7.07924C0 8.68673 0.547088 10.2464 1.55129 11.5016ZM6.75 9C7.99264 9 9 7.99264 9 6.75C9 5.50736 7.99264 4.5 6.75 4.5C5.50736 4.5 4.5 5.50736 4.5 6.75C4.5 7.99264 5.50736 9 6.75 9Z"
+                                            fill="#FA420C" />
+                                    </svg>
+                                    <span class="text-[14px] text-[#4E5561]">London</span>
+                                </div>
+                            </a>
+
+                            <a href="https://tourhopers.com/blog/japan-where-tradition-meets-modern-tranquility"
+                                class="th-title font-head hover:underline line-clamp-2 text-[18px]">Japan
+                                – Where
+                                Tradition Meets Modern Tranquility-</a>
+
+                            <div class="flex flex-col">
+                                <span>Per Person</span>
+                                <div>
+                                    <span class="text-[#FA420C] font-semibold text-xl">₹ 40,000</span> / <s
+                                        class="text-[#969AA2] font-semibold">
+                                        ₹60,000 </s>
+                                </div>
+                            </div>
+                            <a href="https://tourhopers.com/tour/big-bus-london-hop-on-hop-off"
+                                class="th-btn h-fit font-semibold">
+                                Book Now
+                                <svg width="12" height="12" viewBox="0 0 12 12" xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M1.081 2.637v-.98c0-.416.336-.752.75-.75L10.42.905c.415 0 .75.336.749.75v8.59a.747.747 0 0 1-.75.75h-.98a.75.75 0 0 1-.75-.767l.126-5.2-6.35 6.351a.75.75 0 0 1-1.061 0l-.707-.707a.75.75 0 0 1 0-1.06l6.35-6.351-5.199.126a.745.745 0 0 1-.767-.75">
+                                    </path>
+                                </svg>
+                            </a>
+
+                            <div class="card-seperator"></div>
+                            <div class="flex justify-between items-center">
+                                <span class="flex gap-2 items-center text-[14px]">
+                                    <div
+                                        class="tour-rating bg-[#0D4048] text-white py-[5px] px-[10px] rounded-[4px] text-[14px]">
+                                        5.0
+                                    </div>
+                                    Rating
+                                </span>
+                                <div class="flex items-center gap-2">
+
+                                    <div class="icon bg-[#D9EBEE] p-2 rounded-[50%]">
+                                        <svg width="18" height="18" viewBox="0 0 18 18" fill="none"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <g clip-path="url(#clip0_79_81)">
+                                                <path fill-rule="evenodd" clip-rule="evenodd"
+                                                    d="M7.07527 14.4794L8.03746 15.5006C8.5696 16.0653 9.4311 16.0653 9.96189 15.5006L10.9241 14.4794C9.8612 13.3513 8.13819 13.3513 7.07527 14.4794ZM3.22642 10.3945L5.15085 12.4369C7.27261 10.1836 10.7268 10.1836 12.8499 12.4369L14.7743 10.3945C11.5856 7.00876 6.41519 7.00876 3.22642 10.3945ZM17.6011 7.39301L16.6987 8.35068C12.4471 3.83834 5.5537 3.83834 1.30065 8.35068L0.39833 7.39301C-0.178724 6.78058 -0.120217 5.7668 0.518081 5.22515C5.46659 1.02912 12.5342 1.02912 17.4827 5.22515C18.121 5.7668 18.1781 6.78058 17.6011 7.39301Z"
+                                                    fill="#0D4048" />
+                                            </g>
+                                            <defs>
+                                                <clipPath id="clip0_79_81">
+                                                    <rect width="18" height="18" fill="white" />
+                                                </clipPath>
+                                            </defs>
+                                        </svg>
+
+                                    </div>
+
+
+                                    <div class="icon bg-[#D9EBEE] p-2 rounded-[50%]">
+                                        <svg width="18" height="18" viewBox="0 0 16 16" fill="none"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <path
+                                                d="M14.5638 14.1628C14.112 14.7904 13.4714 15.2721 12.724 15.5273C12.6901 15.543 12.6523 15.5508 12.6146 15.5508C12.5781 15.5508 12.5417 15.543 12.5078 15.5286V15.5365C12.5078 15.7917 12.2995 16 12.043 16H11.043C10.7878 16 10.5781 15.7917 10.5781 15.5365V8.35807C10.5781 8.10287 10.7865 7.89323 11.043 7.89323H12.043C12.2982 7.89323 12.5078 8.10156 12.5078 8.35807V8.40234C12.5417 8.38672 12.5781 8.37891 12.6146 8.37891C12.6432 8.37891 12.6719 8.38412 12.6979 8.39193V8.39323C13.2656 8.58203 13.7734 8.90365 14.1849 9.31901V7.70182C14.1849 5.76302 13.5352 4.10417 12.3867 2.9362L11.8776 3.69531C10.8424 2.55599 9.35156 1.83724 7.70052 1.83724C6.03906 1.83724 4.53776 2.5651 3.5026 3.71875L2.88672 2.96615C1.75391 4.12109 1.11198 5.75651 1.11198 7.70182V9.55729C1.55469 9.02604 2.14323 8.61719 2.8138 8.39453V8.39323C2.84115 8.38412 2.86979 8.37891 2.89714 8.37891C2.93359 8.37891 2.97135 8.38672 3.00391 8.40104V8.35677C3.00391 8.10156 3.21354 7.89193 3.46875 7.89193H4.46875C4.72396 7.89193 4.93359 8.10026 4.93359 8.35677V15.5352C4.93359 15.7904 4.72396 15.9987 4.46875 15.9987H3.46875C3.21354 15.9987 3.00391 15.7904 3.00391 15.5352V15.5273C2.97135 15.5417 2.9349 15.5495 2.89714 15.5495C2.85807 15.5495 2.82161 15.5404 2.78906 15.526C2.04167 15.2708 1.40104 14.7891 0.949219 14.1615C0.71224 13.8333 0.527344 13.4661 0.40625 13.0716H0V7.70182C0 5.58333 0.865886 3.65885 2.26172 2.26302C3.65755 0.867187 5.58333 0 7.70052 0C9.81901 0 11.7448 0.867188 13.1393 2.26172C14.5352 3.65755 15.401 5.58203 15.401 7.70052V13.0716H15.1055C14.987 13.4622 14.8021 13.832 14.5638 14.1628Z"
+                                                fill="#0D4048" />
+                                        </svg>
+
+
+                                    </div>
+
+
+                                    <div class="icon bg-[#D9EBEE] p-2 rounded-[50%]">
+                                        <svg width="18" height="18" viewBox="0 0 16 14" fill="none"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M4 1L0 0V13L4 14V1Z" fill="#0D4048" />
+                                            <path d="M16 1L12 0V13L16 14V1Z" fill="#0D4048" />
+                                            <path d="M10 0L6 1V14L10 13V0Z" fill="#0D4048" />
+                                        </svg>
+
+
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full md:w-[48%] lg:flex-1">
+                    <div
+                        class="th-travel-card th-cust flex flex-col gap-4 h-full  border border-[#E8E8E8] rounded-[4px] p-[14px] relative">
+                        <div class="img-placeholder">
+                            <a href="https://tourhopers.com/blog/japan-where-tradition-meets-modern-tranquility">
+                                <img src="https://tourhopers.com/storage/blog/images/image4.jpg" alt=""
+                                    class="rounded-[4px]">
+                            </a>
+                        </div>
+
+
+                        <div class="th-card-content flex flex-col gap-3">
+
+                            <div
+                                class="flex gap-1 items-center bg-[#FFC300] px-2 p-1  rounded-[50px] absolute top-[25px] right-[25px] text-[12px]">
+                                <svg width="16" height="16" viewBox="0 0 14 13" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M9.0466 12.2746C8.92811 12.2746 8.79481 12.2534 8.64669 12.2111C8.49858 12.1688 8.33566 12.0968 8.15792 11.9953L6.93917 11.2716C6.89686 11.2462 6.83338 11.2335 6.74874 11.2335C6.66411 11.2335 6.60063 11.2462 6.55831 11.2716L5.33957 11.9953C4.95871 12.2238 4.64979 12.319 4.41281 12.2809C4.17583 12.2428 4.00656 12.1857 3.90499 12.1095C3.79497 12.0333 3.68706 11.8873 3.58126 11.6715C3.47547 11.4557 3.47335 11.132 3.57492 10.7003L3.85421 9.4435C3.86268 9.39272 3.85633 9.32924 3.83517 9.25307C3.81401 9.1769 3.7865 9.12188 3.75265 9.08803L2.74972 8.0851C2.47889 7.81427 2.33078 7.56671 2.30539 7.34242C2.27999 7.11814 2.28423 6.94675 2.31808 6.82826C2.3604 6.70977 2.45561 6.56801 2.60372 6.40297C2.75184 6.23793 3.01209 6.12156 3.38449 6.05385L4.67941 5.83803C4.73019 5.82957 4.7852 5.80418 4.84445 5.76186C4.90369 5.71954 4.94178 5.67722 4.95871 5.6349L5.68234 4.20033C5.85161 3.85333 6.03992 3.63328 6.24728 3.54018C6.45464 3.44708 6.62179 3.40053 6.74874 3.40053C6.86723 3.40053 7.03016 3.44496 7.23751 3.53383C7.44487 3.6227 7.63742 3.84487 7.81515 4.20033L8.52609 5.6349C8.55148 5.67722 8.5938 5.71954 8.65304 5.76186C8.71229 5.80418 8.76307 5.82957 8.80539 5.83803L10.1003 6.05385C10.4727 6.1131 10.733 6.22735 10.8811 6.39662C11.0292 6.56589 11.1244 6.70977 11.1667 6.82826C11.2006 6.94675 11.2048 7.11814 11.1794 7.34242C11.154 7.56671 11.0059 7.81427 10.7351 8.0851L9.73214 9.08803C9.69829 9.12188 9.67078 9.1769 9.64962 9.25307C9.62846 9.32924 9.62212 9.39272 9.63058 9.4435L9.92257 10.6876C10.0157 11.1277 10.0093 11.4536 9.90353 11.6652C9.79774 11.8768 9.69406 12.0206 9.59249 12.0968C9.54171 12.1391 9.46977 12.1793 9.37667 12.2174C9.28358 12.2555 9.17355 12.2746 9.0466 12.2746ZM6.74874 10.421C6.85877 10.421 6.96668 10.4337 7.07247 10.4591C7.17827 10.4845 7.27348 10.5226 7.35812 10.5734L8.56417 11.297C8.72498 11.3901 8.85193 11.443 8.94503 11.4557C9.03813 11.4684 9.09315 11.4663 9.11007 11.4494C9.13546 11.4324 9.15662 11.3774 9.17355 11.2843C9.19048 11.1912 9.17778 11.0558 9.13546 10.8781L8.84347 9.63393C8.80115 9.44773 8.81173 9.24884 8.87521 9.03725C8.93869 8.82566 9.0339 8.65639 9.16085 8.52944L10.1765 7.51381C10.278 7.41225 10.3415 7.3255 10.3669 7.25356C10.3923 7.18162 10.4008 7.12872 10.3923 7.09487C10.3838 7.05255 10.3457 7.01023 10.278 6.96791C10.2103 6.9256 10.1045 6.89174 9.96066 6.86635L8.66574 6.65053C8.49647 6.62514 8.32931 6.55108 8.16427 6.42836C7.99923 6.30564 7.87863 6.16811 7.80246 6.01576L7.07882 4.58119C7.01958 4.4627 6.95822 4.37384 6.89474 4.31459C6.83126 4.25535 6.7826 4.22573 6.74874 4.22573C6.70643 4.22573 6.65353 4.25323 6.59005 4.30824C6.52658 4.36326 6.46522 4.45424 6.40597 4.58119L5.68234 6.01576C5.60617 6.16811 5.48556 6.30564 5.32052 6.42836C5.15548 6.55108 4.98833 6.62514 4.81906 6.65053L3.52414 6.86635C3.38025 6.89174 3.27446 6.9256 3.20675 6.96791C3.13904 7.01023 3.10096 7.05255 3.09249 7.09487C3.08403 7.12872 3.09461 7.18162 3.12423 7.25356C3.15386 7.3255 3.21945 7.41225 3.32101 7.51381L4.32394 8.52944C4.45936 8.65639 4.55669 8.82778 4.61593 9.0436C4.67518 9.25942 4.68364 9.45619 4.64132 9.63393L4.34933 10.8908C4.31548 11.0685 4.3049 11.2039 4.31759 11.297C4.33029 11.3901 4.34933 11.4409 4.37472 11.4494C4.39165 11.4663 4.44666 11.4684 4.53976 11.4557C4.63286 11.443 4.75981 11.3901 4.92062 11.297L6.12667 10.5734C6.21977 10.5226 6.31922 10.4845 6.42501 10.4591C6.53081 10.4337 6.63872 10.421 6.74874 10.421ZM3.49874 5.27944C3.38872 5.27944 3.2935 5.23923 3.2131 5.15883C3.1327 5.07843 3.09249 4.98321 3.09249 4.87319V1.07729C3.09249 0.967261 3.1327 0.872046 3.2131 0.791643C3.2935 0.71124 3.38872 0.671038 3.49874 0.671038C3.60877 0.671038 3.70399 0.71124 3.78439 0.791643C3.86479 0.872046 3.90499 0.967261 3.90499 1.07729V4.87319C3.90499 4.98321 3.86479 5.07843 3.78439 5.15883C3.70399 5.23923 3.60877 5.27944 3.49874 5.27944ZM9.99874 5.27944C9.88872 5.27944 9.7935 5.23923 9.7131 5.15883C9.6327 5.07843 9.59249 4.98321 9.59249 4.87319V1.07729C9.59249 0.967261 9.6327 0.872046 9.7131 0.791643C9.7935 0.71124 9.88872 0.671038 9.99874 0.671038C10.1088 0.671038 10.204 0.71124 10.2844 0.791643C10.3648 0.872046 10.405 0.967261 10.405 1.07729V4.87319C10.405 4.98321 10.3648 5.07843 10.2844 5.15883C10.204 5.23923 10.1088 5.27944 9.99874 5.27944ZM6.74874 2.57533C6.63872 2.57533 6.5435 2.53513 6.4631 2.45473C6.3827 2.37433 6.34249 2.27911 6.34249 2.16908V1.07729C6.34249 0.967261 6.3827 0.872046 6.4631 0.791643C6.5435 0.71124 6.63872 0.671038 6.74874 0.671038C6.85877 0.671038 6.95399 0.71124 7.03439 0.791643C7.11479 0.872046 7.15499 0.967261 7.15499 1.07729V2.16908C7.15499 2.27911 7.11479 2.37433 7.03439 2.45473C6.95399 2.53513 6.85877 2.57533 6.74874 2.57533Z"
+                                        fill="black" />
+                                </svg>
+
+                                Save 10%
+                            </div>
+
+
+
+                            <a href="#">
+                                <div class="flex items-center gap-1">
+                                    <svg width="16" height="16" viewBox="0 0 14 18" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path fill-rule="evenodd" clip-rule="evenodd"
+                                            d="M1.55129 11.5016L6.75 18L11.9487 11.5016C12.9529 10.2464 13.5 8.68673 13.5 7.07924V6.75C13.5 3.02208 10.4779 0 6.75 0C3.02208 0 0 3.02208 0 6.75V7.07924C0 8.68673 0.547088 10.2464 1.55129 11.5016ZM6.75 9C7.99264 9 9 7.99264 9 6.75C9 5.50736 7.99264 4.5 6.75 4.5C5.50736 4.5 4.5 5.50736 4.5 6.75C4.5 7.99264 5.50736 9 6.75 9Z"
+                                            fill="#FA420C" />
+                                    </svg>
+                                    <span class="text-[14px] text-[#4E5561]">London</span>
+                                </div>
+                            </a>
+
+                            <a href="https://tourhopers.com/blog/japan-where-tradition-meets-modern-tranquility"
+                                class="th-title font-head hover:underline line-clamp-2 text-[18px]">Japan
+                                – Where
+                                Tradition Meets Modern Tranquility-</a>
+
+                            <div class="flex flex-col">
+                                <span>Per Person</span>
+                                <div>
+                                    <span class="text-[#FA420C] font-semibold text-xl">₹ 40,000</span> / <s
+                                        class="text-[#969AA2] font-semibold">
+                                        ₹60,000 </s>
+                                </div>
+                            </div>
+                            <a href="https://tourhopers.com/tour/big-bus-london-hop-on-hop-off"
+                                class="th-btn h-fit font-semibold">
+                                Book Now
+                                <svg width="12" height="12" viewBox="0 0 12 12" xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M1.081 2.637v-.98c0-.416.336-.752.75-.75L10.42.905c.415 0 .75.336.749.75v8.59a.747.747 0 0 1-.75.75h-.98a.75.75 0 0 1-.75-.767l.126-5.2-6.35 6.351a.75.75 0 0 1-1.061 0l-.707-.707a.75.75 0 0 1 0-1.06l6.35-6.351-5.199.126a.745.745 0 0 1-.767-.75">
+                                    </path>
+                                </svg>
+                            </a>
+
+                            <div class="card-seperator"></div>
+                            <div class="flex justify-between items-center">
+                                <span class="flex gap-2 items-center text-[14px]">
+                                    <div
+                                        class="tour-rating bg-[#0D4048] text-white py-[5px] px-[10px] rounded-[4px] text-[14px]">
+                                        5.0
+                                    </div>
+                                    Rating
+                                </span>
+                                <div class="flex items-center gap-2">
+
+                                    <div class="icon bg-[#D9EBEE] p-2 rounded-[50%]">
+                                        <svg width="18" height="18" viewBox="0 0 18 18" fill="none"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <g clip-path="url(#clip0_79_81)">
+                                                <path fill-rule="evenodd" clip-rule="evenodd"
+                                                    d="M7.07527 14.4794L8.03746 15.5006C8.5696 16.0653 9.4311 16.0653 9.96189 15.5006L10.9241 14.4794C9.8612 13.3513 8.13819 13.3513 7.07527 14.4794ZM3.22642 10.3945L5.15085 12.4369C7.27261 10.1836 10.7268 10.1836 12.8499 12.4369L14.7743 10.3945C11.5856 7.00876 6.41519 7.00876 3.22642 10.3945ZM17.6011 7.39301L16.6987 8.35068C12.4471 3.83834 5.5537 3.83834 1.30065 8.35068L0.39833 7.39301C-0.178724 6.78058 -0.120217 5.7668 0.518081 5.22515C5.46659 1.02912 12.5342 1.02912 17.4827 5.22515C18.121 5.7668 18.1781 6.78058 17.6011 7.39301Z"
+                                                    fill="#0D4048" />
+                                            </g>
+                                            <defs>
+                                                <clipPath id="clip0_79_81">
+                                                    <rect width="18" height="18" fill="white" />
+                                                </clipPath>
+                                            </defs>
+                                        </svg>
+
+                                    </div>
+
+
+                                    <div class="icon bg-[#D9EBEE] p-2 rounded-[50%]">
+                                        <svg width="18" height="18" viewBox="0 0 16 16" fill="none"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <path
+                                                d="M14.5638 14.1628C14.112 14.7904 13.4714 15.2721 12.724 15.5273C12.6901 15.543 12.6523 15.5508 12.6146 15.5508C12.5781 15.5508 12.5417 15.543 12.5078 15.5286V15.5365C12.5078 15.7917 12.2995 16 12.043 16H11.043C10.7878 16 10.5781 15.7917 10.5781 15.5365V8.35807C10.5781 8.10287 10.7865 7.89323 11.043 7.89323H12.043C12.2982 7.89323 12.5078 8.10156 12.5078 8.35807V8.40234C12.5417 8.38672 12.5781 8.37891 12.6146 8.37891C12.6432 8.37891 12.6719 8.38412 12.6979 8.39193V8.39323C13.2656 8.58203 13.7734 8.90365 14.1849 9.31901V7.70182C14.1849 5.76302 13.5352 4.10417 12.3867 2.9362L11.8776 3.69531C10.8424 2.55599 9.35156 1.83724 7.70052 1.83724C6.03906 1.83724 4.53776 2.5651 3.5026 3.71875L2.88672 2.96615C1.75391 4.12109 1.11198 5.75651 1.11198 7.70182V9.55729C1.55469 9.02604 2.14323 8.61719 2.8138 8.39453V8.39323C2.84115 8.38412 2.86979 8.37891 2.89714 8.37891C2.93359 8.37891 2.97135 8.38672 3.00391 8.40104V8.35677C3.00391 8.10156 3.21354 7.89193 3.46875 7.89193H4.46875C4.72396 7.89193 4.93359 8.10026 4.93359 8.35677V15.5352C4.93359 15.7904 4.72396 15.9987 4.46875 15.9987H3.46875C3.21354 15.9987 3.00391 15.7904 3.00391 15.5352V15.5273C2.97135 15.5417 2.9349 15.5495 2.89714 15.5495C2.85807 15.5495 2.82161 15.5404 2.78906 15.526C2.04167 15.2708 1.40104 14.7891 0.949219 14.1615C0.71224 13.8333 0.527344 13.4661 0.40625 13.0716H0V7.70182C0 5.58333 0.865886 3.65885 2.26172 2.26302C3.65755 0.867187 5.58333 0 7.70052 0C9.81901 0 11.7448 0.867188 13.1393 2.26172C14.5352 3.65755 15.401 5.58203 15.401 7.70052V13.0716H15.1055C14.987 13.4622 14.8021 13.832 14.5638 14.1628Z"
+                                                fill="#0D4048" />
+                                        </svg>
+
+
+                                    </div>
+
+
+                                    <div class="icon bg-[#D9EBEE] p-2 rounded-[50%]">
+                                        <svg width="18" height="18" viewBox="0 0 16 14" fill="none"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M4 1L0 0V13L4 14V1Z" fill="#0D4048" />
+                                            <path d="M16 1L12 0V13L16 14V1Z" fill="#0D4048" />
+                                            <path d="M10 0L6 1V14L10 13V0Z" fill="#0D4048" />
+                                        </svg>
+
+
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full md:w-[48%] lg:flex-1">
+                    <div
+                        class="th-travel-card th-cust flex flex-col gap-4 h-full  border border-[#E8E8E8] rounded-[4px] p-[14px] relative">
+                        <div class="img-placeholder">
+                            <a href="https://tourhopers.com/blog/japan-where-tradition-meets-modern-tranquility">
+                                <img src="https://tourhopers.com/storage/blog/images/image4.jpg" alt=""
+                                    class="rounded-[4px]">
+                            </a>
+                        </div>
+
+
+                        <div class="th-card-content flex flex-col gap-3">
+
+                            <div
+                                class="flex gap-1 items-center bg-[#FFC300] px-2 p-1  rounded-[50px] absolute top-[25px] right-[25px] text-[12px]">
+                                <svg width="16" height="16" viewBox="0 0 14 13" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M9.0466 12.2746C8.92811 12.2746 8.79481 12.2534 8.64669 12.2111C8.49858 12.1688 8.33566 12.0968 8.15792 11.9953L6.93917 11.2716C6.89686 11.2462 6.83338 11.2335 6.74874 11.2335C6.66411 11.2335 6.60063 11.2462 6.55831 11.2716L5.33957 11.9953C4.95871 12.2238 4.64979 12.319 4.41281 12.2809C4.17583 12.2428 4.00656 12.1857 3.90499 12.1095C3.79497 12.0333 3.68706 11.8873 3.58126 11.6715C3.47547 11.4557 3.47335 11.132 3.57492 10.7003L3.85421 9.4435C3.86268 9.39272 3.85633 9.32924 3.83517 9.25307C3.81401 9.1769 3.7865 9.12188 3.75265 9.08803L2.74972 8.0851C2.47889 7.81427 2.33078 7.56671 2.30539 7.34242C2.27999 7.11814 2.28423 6.94675 2.31808 6.82826C2.3604 6.70977 2.45561 6.56801 2.60372 6.40297C2.75184 6.23793 3.01209 6.12156 3.38449 6.05385L4.67941 5.83803C4.73019 5.82957 4.7852 5.80418 4.84445 5.76186C4.90369 5.71954 4.94178 5.67722 4.95871 5.6349L5.68234 4.20033C5.85161 3.85333 6.03992 3.63328 6.24728 3.54018C6.45464 3.44708 6.62179 3.40053 6.74874 3.40053C6.86723 3.40053 7.03016 3.44496 7.23751 3.53383C7.44487 3.6227 7.63742 3.84487 7.81515 4.20033L8.52609 5.6349C8.55148 5.67722 8.5938 5.71954 8.65304 5.76186C8.71229 5.80418 8.76307 5.82957 8.80539 5.83803L10.1003 6.05385C10.4727 6.1131 10.733 6.22735 10.8811 6.39662C11.0292 6.56589 11.1244 6.70977 11.1667 6.82826C11.2006 6.94675 11.2048 7.11814 11.1794 7.34242C11.154 7.56671 11.0059 7.81427 10.7351 8.0851L9.73214 9.08803C9.69829 9.12188 9.67078 9.1769 9.64962 9.25307C9.62846 9.32924 9.62212 9.39272 9.63058 9.4435L9.92257 10.6876C10.0157 11.1277 10.0093 11.4536 9.90353 11.6652C9.79774 11.8768 9.69406 12.0206 9.59249 12.0968C9.54171 12.1391 9.46977 12.1793 9.37667 12.2174C9.28358 12.2555 9.17355 12.2746 9.0466 12.2746ZM6.74874 10.421C6.85877 10.421 6.96668 10.4337 7.07247 10.4591C7.17827 10.4845 7.27348 10.5226 7.35812 10.5734L8.56417 11.297C8.72498 11.3901 8.85193 11.443 8.94503 11.4557C9.03813 11.4684 9.09315 11.4663 9.11007 11.4494C9.13546 11.4324 9.15662 11.3774 9.17355 11.2843C9.19048 11.1912 9.17778 11.0558 9.13546 10.8781L8.84347 9.63393C8.80115 9.44773 8.81173 9.24884 8.87521 9.03725C8.93869 8.82566 9.0339 8.65639 9.16085 8.52944L10.1765 7.51381C10.278 7.41225 10.3415 7.3255 10.3669 7.25356C10.3923 7.18162 10.4008 7.12872 10.3923 7.09487C10.3838 7.05255 10.3457 7.01023 10.278 6.96791C10.2103 6.9256 10.1045 6.89174 9.96066 6.86635L8.66574 6.65053C8.49647 6.62514 8.32931 6.55108 8.16427 6.42836C7.99923 6.30564 7.87863 6.16811 7.80246 6.01576L7.07882 4.58119C7.01958 4.4627 6.95822 4.37384 6.89474 4.31459C6.83126 4.25535 6.7826 4.22573 6.74874 4.22573C6.70643 4.22573 6.65353 4.25323 6.59005 4.30824C6.52658 4.36326 6.46522 4.45424 6.40597 4.58119L5.68234 6.01576C5.60617 6.16811 5.48556 6.30564 5.32052 6.42836C5.15548 6.55108 4.98833 6.62514 4.81906 6.65053L3.52414 6.86635C3.38025 6.89174 3.27446 6.9256 3.20675 6.96791C3.13904 7.01023 3.10096 7.05255 3.09249 7.09487C3.08403 7.12872 3.09461 7.18162 3.12423 7.25356C3.15386 7.3255 3.21945 7.41225 3.32101 7.51381L4.32394 8.52944C4.45936 8.65639 4.55669 8.82778 4.61593 9.0436C4.67518 9.25942 4.68364 9.45619 4.64132 9.63393L4.34933 10.8908C4.31548 11.0685 4.3049 11.2039 4.31759 11.297C4.33029 11.3901 4.34933 11.4409 4.37472 11.4494C4.39165 11.4663 4.44666 11.4684 4.53976 11.4557C4.63286 11.443 4.75981 11.3901 4.92062 11.297L6.12667 10.5734C6.21977 10.5226 6.31922 10.4845 6.42501 10.4591C6.53081 10.4337 6.63872 10.421 6.74874 10.421ZM3.49874 5.27944C3.38872 5.27944 3.2935 5.23923 3.2131 5.15883C3.1327 5.07843 3.09249 4.98321 3.09249 4.87319V1.07729C3.09249 0.967261 3.1327 0.872046 3.2131 0.791643C3.2935 0.71124 3.38872 0.671038 3.49874 0.671038C3.60877 0.671038 3.70399 0.71124 3.78439 0.791643C3.86479 0.872046 3.90499 0.967261 3.90499 1.07729V4.87319C3.90499 4.98321 3.86479 5.07843 3.78439 5.15883C3.70399 5.23923 3.60877 5.27944 3.49874 5.27944ZM9.99874 5.27944C9.88872 5.27944 9.7935 5.23923 9.7131 5.15883C9.6327 5.07843 9.59249 4.98321 9.59249 4.87319V1.07729C9.59249 0.967261 9.6327 0.872046 9.7131 0.791643C9.7935 0.71124 9.88872 0.671038 9.99874 0.671038C10.1088 0.671038 10.204 0.71124 10.2844 0.791643C10.3648 0.872046 10.405 0.967261 10.405 1.07729V4.87319C10.405 4.98321 10.3648 5.07843 10.2844 5.15883C10.204 5.23923 10.1088 5.27944 9.99874 5.27944ZM6.74874 2.57533C6.63872 2.57533 6.5435 2.53513 6.4631 2.45473C6.3827 2.37433 6.34249 2.27911 6.34249 2.16908V1.07729C6.34249 0.967261 6.3827 0.872046 6.4631 0.791643C6.5435 0.71124 6.63872 0.671038 6.74874 0.671038C6.85877 0.671038 6.95399 0.71124 7.03439 0.791643C7.11479 0.872046 7.15499 0.967261 7.15499 1.07729V2.16908C7.15499 2.27911 7.11479 2.37433 7.03439 2.45473C6.95399 2.53513 6.85877 2.57533 6.74874 2.57533Z"
+                                        fill="black" />
+                                </svg>
+
+                                Save 10%
+                            </div>
+
+
+
+                            <a href="#">
+                                <div class="flex items-center gap-1">
+                                    <svg width="16" height="16" viewBox="0 0 14 18" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path fill-rule="evenodd" clip-rule="evenodd"
+                                            d="M1.55129 11.5016L6.75 18L11.9487 11.5016C12.9529 10.2464 13.5 8.68673 13.5 7.07924V6.75C13.5 3.02208 10.4779 0 6.75 0C3.02208 0 0 3.02208 0 6.75V7.07924C0 8.68673 0.547088 10.2464 1.55129 11.5016ZM6.75 9C7.99264 9 9 7.99264 9 6.75C9 5.50736 7.99264 4.5 6.75 4.5C5.50736 4.5 4.5 5.50736 4.5 6.75C4.5 7.99264 5.50736 9 6.75 9Z"
+                                            fill="#FA420C" />
+                                    </svg>
+                                    <span class="text-[14px] text-[#4E5561]">London</span>
+                                </div>
+                            </a>
+
+                            <a href="https://tourhopers.com/blog/japan-where-tradition-meets-modern-tranquility"
+                                class="th-title font-head hover:underline line-clamp-2 text-[18px]">Japan
+                                – Where
+                                Tradition Meets Modern Tranquility-</a>
+
+                            <div class="flex flex-col">
+                                <span>Per Person</span>
+                                <div>
+                                    <span class="text-[#FA420C] font-semibold text-xl">₹ 40,000</span> / <s
+                                        class="text-[#969AA2] font-semibold">
+                                        ₹60,000 </s>
+                                </div>
+                            </div>
+                            <a href="https://tourhopers.com/tour/big-bus-london-hop-on-hop-off"
+                                class="th-btn h-fit font-semibold">
+                                Book Now
+                                <svg width="12" height="12" viewBox="0 0 12 12" xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M1.081 2.637v-.98c0-.416.336-.752.75-.75L10.42.905c.415 0 .75.336.749.75v8.59a.747.747 0 0 1-.75.75h-.98a.75.75 0 0 1-.75-.767l.126-5.2-6.35 6.351a.75.75 0 0 1-1.061 0l-.707-.707a.75.75 0 0 1 0-1.06l6.35-6.351-5.199.126a.745.745 0 0 1-.767-.75">
+                                    </path>
+                                </svg>
+                            </a>
+
+                            <div class="card-seperator"></div>
+                            <div class="flex justify-between items-center">
+                                <span class="flex gap-2 items-center text-[14px]">
+                                    <div
+                                        class="tour-rating bg-[#0D4048] text-white py-[5px] px-[10px] rounded-[4px] text-[14px]">
+                                        5.0
+                                    </div>
+                                    Rating
+                                </span>
+                                <div class="flex items-center gap-2">
+
+                                    <div class="icon bg-[#D9EBEE] p-2 rounded-[50%]">
+                                        <svg width="18" height="18" viewBox="0 0 18 18" fill="none"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <g clip-path="url(#clip0_79_81)">
+                                                <path fill-rule="evenodd" clip-rule="evenodd"
+                                                    d="M7.07527 14.4794L8.03746 15.5006C8.5696 16.0653 9.4311 16.0653 9.96189 15.5006L10.9241 14.4794C9.8612 13.3513 8.13819 13.3513 7.07527 14.4794ZM3.22642 10.3945L5.15085 12.4369C7.27261 10.1836 10.7268 10.1836 12.8499 12.4369L14.7743 10.3945C11.5856 7.00876 6.41519 7.00876 3.22642 10.3945ZM17.6011 7.39301L16.6987 8.35068C12.4471 3.83834 5.5537 3.83834 1.30065 8.35068L0.39833 7.39301C-0.178724 6.78058 -0.120217 5.7668 0.518081 5.22515C5.46659 1.02912 12.5342 1.02912 17.4827 5.22515C18.121 5.7668 18.1781 6.78058 17.6011 7.39301Z"
+                                                    fill="#0D4048" />
+                                            </g>
+                                            <defs>
+                                                <clipPath id="clip0_79_81">
+                                                    <rect width="18" height="18" fill="white" />
+                                                </clipPath>
+                                            </defs>
+                                        </svg>
+
+                                    </div>
+
+
+                                    <div class="icon bg-[#D9EBEE] p-2 rounded-[50%]">
+                                        <svg width="18" height="18" viewBox="0 0 16 16" fill="none"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <path
+                                                d="M14.5638 14.1628C14.112 14.7904 13.4714 15.2721 12.724 15.5273C12.6901 15.543 12.6523 15.5508 12.6146 15.5508C12.5781 15.5508 12.5417 15.543 12.5078 15.5286V15.5365C12.5078 15.7917 12.2995 16 12.043 16H11.043C10.7878 16 10.5781 15.7917 10.5781 15.5365V8.35807C10.5781 8.10287 10.7865 7.89323 11.043 7.89323H12.043C12.2982 7.89323 12.5078 8.10156 12.5078 8.35807V8.40234C12.5417 8.38672 12.5781 8.37891 12.6146 8.37891C12.6432 8.37891 12.6719 8.38412 12.6979 8.39193V8.39323C13.2656 8.58203 13.7734 8.90365 14.1849 9.31901V7.70182C14.1849 5.76302 13.5352 4.10417 12.3867 2.9362L11.8776 3.69531C10.8424 2.55599 9.35156 1.83724 7.70052 1.83724C6.03906 1.83724 4.53776 2.5651 3.5026 3.71875L2.88672 2.96615C1.75391 4.12109 1.11198 5.75651 1.11198 7.70182V9.55729C1.55469 9.02604 2.14323 8.61719 2.8138 8.39453V8.39323C2.84115 8.38412 2.86979 8.37891 2.89714 8.37891C2.93359 8.37891 2.97135 8.38672 3.00391 8.40104V8.35677C3.00391 8.10156 3.21354 7.89193 3.46875 7.89193H4.46875C4.72396 7.89193 4.93359 8.10026 4.93359 8.35677V15.5352C4.93359 15.7904 4.72396 15.9987 4.46875 15.9987H3.46875C3.21354 15.9987 3.00391 15.7904 3.00391 15.5352V15.5273C2.97135 15.5417 2.9349 15.5495 2.89714 15.5495C2.85807 15.5495 2.82161 15.5404 2.78906 15.526C2.04167 15.2708 1.40104 14.7891 0.949219 14.1615C0.71224 13.8333 0.527344 13.4661 0.40625 13.0716H0V7.70182C0 5.58333 0.865886 3.65885 2.26172 2.26302C3.65755 0.867187 5.58333 0 7.70052 0C9.81901 0 11.7448 0.867188 13.1393 2.26172C14.5352 3.65755 15.401 5.58203 15.401 7.70052V13.0716H15.1055C14.987 13.4622 14.8021 13.832 14.5638 14.1628Z"
+                                                fill="#0D4048" />
+                                        </svg>
+
+
+                                    </div>
+
+
+                                    <div class="icon bg-[#D9EBEE] p-2 rounded-[50%]">
+                                        <svg width="18" height="18" viewBox="0 0 16 14" fill="none"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M4 1L0 0V13L4 14V1Z" fill="#0D4048" />
+                                            <path d="M16 1L12 0V13L16 14V1Z" fill="#0D4048" />
+                                            <path d="M10 0L6 1V14L10 13V0Z" fill="#0D4048" />
+                                        </svg>
+
+
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+        <!-- Why Choose -->
+        <section class="bg-[#F3F4F6] th-con mb-5">
+            <div class="container th-con p-6">
+                <div class="grid grid-cols-12 gap-x-4 gap-y-8 sm:gap-y-10 items-center why-ch">
+                    <div class="col-span-full lg:col-span-4">
+                        <img src="./assets/images/Why-Bg.png" class="md:text-center" alt="why must visit">
+                    </div>
+                    <div class="col-span-full lg:col-span-8">
+                        <h2 class="font-semibold mb-0 h2">Why You Must Visit London</h2>
+                        <p>London is a must-visit destination for its exceptional blend of centuries-old history, iconic
+                            landmarks
+                            like Big Ben and the Tower of London, and the world-class free museums. Visitors can enjoy
+                            diverse,
+                            top-tier dining, vibrant theatre scenes, and expansive royal parks, making it a culturally
+                            rich,
+                            memorable, and accessible city.</p>
+                        <ul class="tick-list">
+                            <li>To witness the culturally rich historic sites.</li>
+                            <li>Exploring renowned institutions, including the British Museum, Natural History Museum,
+                                and Tate
+                                Modern.</li>
+                            <li>Experiencing a confluence of culinary offerings, including everything from traditional
+                                afternoon tea
+                                to contemporary international cuisine.</li>
+                            <li>Attending world-renowned West End theatre shows, musicals, and performances.</li>
+                            <li>Relaxing in the expansive royal parks.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="container mb-5 th-con">
+            <div class="flex flex-col items-center justify-center capitalize mb-[18px] text-center">
+                <div class="font-subhead text-[18px] text-primary text-center">Top Destinations</div>
+                <h2 class="text-center font-semibold h2">Top 5 Things to Do in London</h2>
+                <p>Top things to do in London include visiting iconic landmarks, enjoying 360-degree views from the
+                    London Eye,
+                    and exploring world-class museums. Refer to the list of events to enjoy while staying in London. 
+                </p>
+            </div>
+            <div class="grid grid-cols-12 gap-x-4 gap-y-8 sm:gap-y-10">
+                <div class="col-span-full lg:col-span-3">
+                    <div class="th-travel-card flex flex-col">
+                        <div class="img-placeholder rounded-[10px] mb-5">
+                            <a href="https://tourhopers.com/blog/japan-where-tradition-meets-modern-tranquility">
+                                <img src="https://tourhopers.com/storage/blog/images/image4.jpg" alt="">
+                            </a>
+                        </div>
+
+                        <div class="th-card-content flex flex-col">
+
+                            <a href="https://tourhopers.com/blog/japan-where-tradition-meets-modern-tranquility"
+                                class="th-title font-head hover:underline line-clamp-2 text-[18px] mb-3">Buckingham
+                                Palace</a>
+
+                            <p class="!mb-0" data-lines="2">
+                                The world is calling, and 2025 is shaping up to be a year full of adventure, discovery,
+                                and
+                                unforgettable experiences
+                            </p>
+
+
+                        </div>
+                    </div>
+                </div>
+                <div class="col-span-full lg:col-span-3">
+                    <div class="th-travel-card flex flex-col">
+                        <div class="img-placeholder rounded-[10px] mb-5">
+                            <a href="https://tourhopers.com/blog/japan-where-tradition-meets-modern-tranquility">
+                                <img src="https://tourhopers.com/storage/blog/images/image4.jpg" alt="">
+                            </a>
+                        </div>
+
+                        <div class="th-card-content flex flex-col">
+
+                            <a href="https://tourhopers.com/blog/japan-where-tradition-meets-modern-tranquility"
+                                class="th-title font-head hover:underline line-clamp-2 text-[18px] mb-3">Buckingham
+                                Palace</a>
+
+                            <p class="!mb-0" data-lines="2">
+                                The world is calling, and 2025 is shaping up to be a year full of adventure, discovery,
+                                and
+                                unforgettable experiences
+                            </p>
+
+
+                        </div>
+                    </div>
+                </div>
+                <div class="col-span-full lg:col-span-3">
+                    <div class="th-travel-card flex flex-col">
+                        <div class="img-placeholder rounded-[10px] mb-5">
+                            <a href="https://tourhopers.com/blog/japan-where-tradition-meets-modern-tranquility">
+                                <img src="https://tourhopers.com/storage/blog/images/image4.jpg" alt="">
+                            </a>
+                        </div>
+
+                        <div class="th-card-content flex flex-col">
+
+                            <a href="https://tourhopers.com/blog/japan-where-tradition-meets-modern-tranquility"
+                                class="th-title font-head hover:underline line-clamp-2 text-[18px] mb-3">Buckingham
+                                Palace</a>
+
+                            <p class="!mb-0" data-lines="2">
+                                The world is calling, and 2025 is shaping up to be a year full of adventure, discovery,
+                                and
+                                unforgettable experiences
+                            </p>
+
+
+                        </div>
+                    </div>
+                </div>
+                <div class="col-span-full lg:col-span-3">
+                    <div class="th-travel-card flex flex-col">
+                        <div class="img-placeholder rounded-[10px] mb-5">
+                            <a href="https://tourhopers.com/blog/japan-where-tradition-meets-modern-tranquility">
+                                <img src="https://tourhopers.com/storage/blog/images/image4.jpg" alt="">
+                            </a>
+                        </div>
+
+                        <div class="th-card-content flex flex-col">
+
+                            <a href="https://tourhopers.com/blog/japan-where-tradition-meets-modern-tranquility"
+                                class="th-title font-head hover:underline line-clamp-2 text-[18px] mb-3">Buckingham
+                                Palace</a>
+
+                            <p class="!mb-0" data-lines="2">
+                                The world is calling, and 2025 is shaping up to be a year full of adventure, discovery,
+                                and
+                                unforgettable experiences
+                            </p>
+
+
+                        </div>
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+
+        <div class="container th-con mb-5">
+            <div class="flex flex-col items-center justify-center capitalize mb-[30px]">
+                <span class="font-subhead text-[18px] text-primary">Exclusive Offers</span>
+                <span class="font-head text-black h2">
+                    Top London Attractions & Landmarks
+                </span>
+            </div>
+            <p class="text-center">Top London tourist attractions and landmarks, which are considered the best places to
+                visit
+                in London, include iconic sites and historic sites like Buckingham Palace, the Tower of London, Big Ben,
+                and the
+                Houses of Parliament. It also contains famous museums and cultural sites, such as the British Museum,
+                Tate
+                Modern, and Shakespeare’s Globe. </p>
+            <p class="text-center">The city encompasses famous neighborhoods like the London Eye, the Shard, and Covent
+                Garden. Apart from these, London also has green spaces like Hyde Park and Kensington Gardens.</p>
+            <div class="w-full overflow-hidden">
+                <div
+                    class="lg:grid lg:grid-cols-12 flex overflow-x-auto gap-4 px-4 scroll-smooth scrollbar-thin scrollbar-thumb-gray-400 scrollbar-track-transparent">
+
+                    <div class="flex-shrink-0 w-[220px] lg:w-auto lg:col-span-3">
+                        <div class="th-overlay-card relative flex flex-col overflow-hidden w-full rounded">
+                            <div class="img-placeholder aspect-[3/4] relative overflow-hidden ">
+                                <a
+                                    href="https://tourhopers.com/tour/city-woods-hop-on-hop-off-san-francisco-tour-muir-woods-tour">
+                                    <img src="https://tourhopers.com/storage/tour/images/imgi-20-hoho-12-rmuwhq.jpg"
+                                        alt="" class="w-full h-full object-cover rounded-t-[4px]">
+                                </a>
+                            </div>
+                            <div
+                                class="th-card-content flex flex-col gap-3 absolute inset-0 bg-[linear-gradient(to_bottom,_rgb(0_0_0_/_0%)_0%,_rgb(0_0_0_/_6%)_27%,_rgb(0_0_0_/_91%)_90%)] transition-all duration-300 ease-in-out p-[20px]">
+                                <div class="cont">
+                                    <a href="https://tourhopers.com/tour/city-woods-hop-on-hop-off-san-francisco-tour-muir-woods-tour"
+                                        class="th-title mt-auto font-head text-white hover:underline line-clamp-2 text-[18px] mb-3">
+                                        City &amp; Woods: Hop-On Hop-Off San Francisco Tour &amp; Muir Woods Tour
+                                    </a>
+                                    <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex-shrink-0 w-[220px] lg:w-auto lg:col-span-3">
+                        <div class="th-overlay-card relative flex flex-col overflow-hidden w-full rounded">
+                            <div class="img-placeholder aspect-[3/4] relative overflow-hidden ">
+                                <a
+                                    href="https://tourhopers.com/tour/city-woods-hop-on-hop-off-san-francisco-tour-muir-woods-tour">
+                                    <img src="https://tourhopers.com/storage/tour/images/imgi-20-hoho-12-rmuwhq.jpg"
+                                        alt="" class="w-full h-full object-cover rounded-t-[4px]">
+                                </a>
+                            </div>
+                            <div
+                                class="th-card-content flex flex-col gap-3 absolute inset-0 bg-[linear-gradient(to_bottom,_rgb(0_0_0_/_0%)_0%,_rgb(0_0_0_/_6%)_27%,_rgb(0_0_0_/_91%)_90%)] transition-all duration-300 ease-in-out p-[20px]">
+                                <div class="cont">
+                                    <a href="https://tourhopers.com/tour/city-woods-hop-on-hop-off-san-francisco-tour-muir-woods-tour"
+                                        class="th-title mt-auto font-head text-white hover:underline line-clamp-2 text-[18px] mb-3">
+                                        City &amp; Woods: Hop-On Hop-Off San Francisco Tour &amp; Muir Woods Tour
+                                    </a>
+                                    <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex-shrink-0 w-[220px] lg:w-auto lg:col-span-3">
+                        <div class="th-overlay-card relative flex flex-col overflow-hidden w-full rounded">
+                            <div class="img-placeholder aspect-[3/4] relative overflow-hidden ">
+                                <a
+                                    href="https://tourhopers.com/tour/city-woods-hop-on-hop-off-san-francisco-tour-muir-woods-tour">
+                                    <img src="https://tourhopers.com/storage/tour/images/imgi-20-hoho-12-rmuwhq.jpg"
+                                        alt="" class="w-full h-full object-cover rounded-t-[4px]">
+                                </a>
+                            </div>
+                            <div
+                                class="th-card-content flex flex-col gap-3 absolute inset-0 bg-[linear-gradient(to_bottom,_rgb(0_0_0_/_0%)_0%,_rgb(0_0_0_/_6%)_27%,_rgb(0_0_0_/_91%)_90%)] transition-all duration-300 ease-in-out p-[20px]">
+                                <div class="cont">
+                                    <a href="https://tourhopers.com/tour/city-woods-hop-on-hop-off-san-francisco-tour-muir-woods-tour"
+                                        class="th-title mt-auto font-head text-white hover:underline line-clamp-2 text-[18px] mb-3">
+                                        City &amp; Woods: Hop-On Hop-Off San Francisco Tour &amp; Muir Woods Tour
+                                    </a>
+                                    <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex-shrink-0 w-[220px] lg:w-auto lg:col-span-3">
+                        <div class="th-overlay-card relative flex flex-col overflow-hidden w-full rounded">
+                            <div class="img-placeholder aspect-[3/4] relative overflow-hidden ">
+                                <a
+                                    href="https://tourhopers.com/tour/city-woods-hop-on-hop-off-san-francisco-tour-muir-woods-tour">
+                                    <img src="https://tourhopers.com/storage/tour/images/imgi-20-hoho-12-rmuwhq.jpg"
+                                        alt="" class="w-full h-full object-cover rounded-t-[4px]">
+                                </a>
+                            </div>
+                            <div
+                                class="th-card-content flex flex-col gap-3 absolute inset-0 bg-[linear-gradient(to_bottom,_rgb(0_0_0_/_0%)_0%,_rgb(0_0_0_/_6%)_27%,_rgb(0_0_0_/_91%)_90%)] transition-all duration-300 ease-in-out p-[20px]">
+                                <div class="cont">
+                                    <a href="https://tourhopers.com/tour/city-woods-hop-on-hop-off-san-francisco-tour-muir-woods-tour"
+                                        class="th-title mt-auto font-head text-white hover:underline line-clamp-2 text-[18px] mb-3">
+                                        City &amp; Woods: Hop-On Hop-Off San Francisco Tour &amp; Muir Woods Tour
+                                    </a>
+                                    <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex-shrink-0 w-[220px] lg:w-auto lg:col-span-3">
+                        <div class="th-overlay-card relative flex flex-col overflow-hidden w-full rounded">
+                            <div class="img-placeholder aspect-[3/4] relative overflow-hidden ">
+                                <a
+                                    href="https://tourhopers.com/tour/city-woods-hop-on-hop-off-san-francisco-tour-muir-woods-tour">
+                                    <img src="https://tourhopers.com/storage/tour/images/imgi-20-hoho-12-rmuwhq.jpg"
+                                        alt="" class="w-full h-full object-cover rounded-t-[4px]">
+                                </a>
+                            </div>
+                            <div
+                                class="th-card-content flex flex-col gap-3 absolute inset-0 bg-[linear-gradient(to_bottom,_rgb(0_0_0_/_0%)_0%,_rgb(0_0_0_/_6%)_27%,_rgb(0_0_0_/_91%)_90%)] transition-all duration-300 ease-in-out p-[20px]">
+                                <div class="cont">
+                                    <a href="https://tourhopers.com/tour/city-woods-hop-on-hop-off-san-francisco-tour-muir-woods-tour"
+                                        class="th-title mt-auto font-head text-white hover:underline line-clamp-2 text-[18px] mb-3">
+                                        City &amp; Woods: Hop-On Hop-Off San Francisco Tour &amp; Muir Woods Tour
+                                    </a>
+                                    <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex-shrink-0 w-[220px] lg:w-auto lg:col-span-3">
+                        <div class="th-overlay-card relative flex flex-col overflow-hidden w-full rounded">
+                            <div class="img-placeholder aspect-[3/4] relative overflow-hidden ">
+                                <a
+                                    href="https://tourhopers.com/tour/city-woods-hop-on-hop-off-san-francisco-tour-muir-woods-tour">
+                                    <img src="https://tourhopers.com/storage/tour/images/imgi-20-hoho-12-rmuwhq.jpg"
+                                        alt="" class="w-full h-full object-cover rounded-t-[4px]">
+                                </a>
+                            </div>
+                            <div
+                                class="th-card-content flex flex-col gap-3 absolute inset-0 bg-[linear-gradient(to_bottom,_rgb(0_0_0_/_0%)_0%,_rgb(0_0_0_/_6%)_27%,_rgb(0_0_0_/_91%)_90%)] transition-all duration-300 ease-in-out p-[20px]">
+                                <div class="cont">
+                                    <a href="https://tourhopers.com/tour/city-woods-hop-on-hop-off-san-francisco-tour-muir-woods-tour"
+                                        class="th-title mt-auto font-head text-white hover:underline line-clamp-2 text-[18px] mb-3">
+                                        City &amp; Woods: Hop-On Hop-Off San Francisco Tour &amp; Muir Woods Tour
+                                    </a>
+                                    <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex-shrink-0 w-[220px] lg:w-auto lg:col-span-3">
+                        <div class="th-overlay-card relative flex flex-col overflow-hidden w-full rounded">
+                            <div class="img-placeholder aspect-[3/4] relative overflow-hidden ">
+                                <a
+                                    href="https://tourhopers.com/tour/city-woods-hop-on-hop-off-san-francisco-tour-muir-woods-tour">
+                                    <img src="https://tourhopers.com/storage/tour/images/imgi-20-hoho-12-rmuwhq.jpg"
+                                        alt="" class="w-full h-full object-cover rounded-t-[4px]">
+                                </a>
+                            </div>
+                            <div
+                                class="th-card-content flex flex-col gap-3 absolute inset-0 bg-[linear-gradient(to_bottom,_rgb(0_0_0_/_0%)_0%,_rgb(0_0_0_/_6%)_27%,_rgb(0_0_0_/_91%)_90%)] transition-all duration-300 ease-in-out p-[20px]">
+                                <div class="cont">
+                                    <a href="https://tourhopers.com/tour/city-woods-hop-on-hop-off-san-francisco-tour-muir-woods-tour"
+                                        class="th-title mt-auto font-head text-white hover:underline line-clamp-2 text-[18px] mb-3">
+                                        City &amp; Woods: Hop-On Hop-Off San Francisco Tour &amp; Muir Woods Tour
+                                    </a>
+                                    <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex-shrink-0 w-[220px] lg:w-auto lg:col-span-3">
+                        <div class="th-overlay-card relative flex flex-col overflow-hidden w-full rounded">
+                            <div class="img-placeholder aspect-[3/4] relative overflow-hidden ">
+                                <a
+                                    href="https://tourhopers.com/tour/city-woods-hop-on-hop-off-san-francisco-tour-muir-woods-tour">
+                                    <img src="https://tourhopers.com/storage/tour/images/imgi-20-hoho-12-rmuwhq.jpg"
+                                        alt="" class="w-full h-full object-cover rounded-t-[4px]">
+                                </a>
+                            </div>
+                            <div
+                                class="th-card-content flex flex-col gap-3 absolute inset-0 bg-[linear-gradient(to_bottom,_rgb(0_0_0_/_0%)_0%,_rgb(0_0_0_/_6%)_27%,_rgb(0_0_0_/_91%)_90%)] transition-all duration-300 ease-in-out p-[20px]">
+                                <div class="cont">
+                                    <a href="https://tourhopers.com/tour/city-woods-hop-on-hop-off-san-francisco-tour-muir-woods-tour"
+                                        class="th-title mt-auto font-head text-white hover:underline line-clamp-2 text-[18px] mb-3">
+                                        City &amp; Woods: Hop-On Hop-Off San Francisco Tour &amp; Muir Woods Tour
+                                    </a>
+                                    <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        <!-- Faqs -->
+        <div class="faq__wrapper th-con">
+            <div class="container">
+                <div class="flex flex-col items-center justify-center capitalize mb-[18px]"><span
+                        class="font-subhead text-[18px] text-primary text-center">Top Queries</span>
+                    <h2 class="text-center h2">Frequently Asked Questions</h2>
+                </div>
+                <div class="th-faqs grid grid-cols-12 gap-4">
+                    <div class="th-faqs-item col-span-full lg:col-span-6">
+                        <details class="p-5 border border-[#e3e3e3] rounded-[4px] mb-2.5">
+                            <summary
+                                class="text-black flex cursor-pointer font-semibold relative gap-2.5 transition-all duration-200 ease-in-out focus:outline-none">
+                                What are the must-see attractions in London?<span
+                                    class="ml-auto flex-none w-4 h-4 bg-no-repeat bg-center"><svg
+                                        xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="#212529" width="16"
+                                        height="16">
+                                        <path fill-rule="evenodd"
+                                            d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708">
+                                        </path>
+                                    </svg></span></summary>
+                            <div class="content mt-2 border-t border-[#e3e3e3] pt-4">
+                                <p>London’s must-see attractions include iconic landmarks like Big Ben, the Tower of
+                                    London,
+                                    Buckingham Palace, and the London Eye.</p>
+                            </div>
+                        </details>
+                    </div>
+                    <div class="th-faqs-item col-span-full lg:col-span-6">
+                        <details class="p-5 border border-[#e3e3e3] rounded-[4px] mb-2.5">
+                            <summary
+                                class="text-black flex cursor-pointer font-semibold relative gap-2.5 transition-all duration-200 ease-in-out focus:outline-none">
+                                What are some free things to do in London?<span
+                                    class="ml-auto flex-none w-4 h-4 bg-no-repeat bg-center"><svg
+                                        xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="#212529" width="16"
+                                        height="16">
+                                        <path fill-rule="evenodd"
+                                            d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708">
+                                        </path>
+                                    </svg></span></summary>
+                            <div class="content mt-2 border-t border-[#e3e3e3] pt-4">
+                                <p>Many museums are free, including the British Museum, Natural History Museum, and
+                                    Science
+                                    Museum—the Garden at 120 offers free panoramic views.</p>
+                            </div>
+                        </details>
+                    </div>
+                    <div class="th-faqs-item col-span-full lg:col-span-6">
+                        <details class="p-5 border border-[#e3e3e3] rounded-[4px] mb-2.5">
+                            <summary
+                                class="text-black flex cursor-pointer font-semibold relative gap-2.5 transition-all duration-200 ease-in-out focus:outline-none">
+                                What are the best areas for shopping and food in London?<span
+                                    class="ml-auto flex-none w-4 h-4 bg-no-repeat bg-center"><svg
+                                        xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="#212529" width="16"
+                                        height="16">
+                                        <path fill-rule="evenodd"
+                                            d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708">
+                                        </path>
+                                    </svg></span></summary>
+                            <div class="content mt-2 border-t border-[#e3e3e3] pt-4">
+                                <p>The best areas for shopping and food in London include Borough Market (food), Camden
+                                    Market, and Portobello Market.</p>
+                            </div>
+                        </details>
+                    </div>
+                    <div class="th-faqs-item col-span-full lg:col-span-6">
+                        <details class="p-5 border border-[#e3e3e3] rounded-[4px] mb-2.5">
+                            <summary
+                                class="text-black flex cursor-pointer font-semibold relative gap-2.5 transition-all duration-200 ease-in-out focus:outline-none">
+                                When is the best time to visit London?<span
+                                    class="ml-auto flex-none w-4 h-4 bg-no-repeat bg-center"><svg
+                                        xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="#212529" width="16"
+                                        height="16">
+                                        <path fill-rule="evenodd"
+                                            d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708">
+                                        </path>
+                                    </svg></span></summary>
+                            <div class="content mt-2 border-t border-[#e3e3e3] pt-4">
+                                <p>London is great year-round, but spring and summer offer better weather for parks.
+                                    Autumn
+                                    and winter are ideal for museums, theatre, and Christmas markets.</p>
+                            </div>
+                        </details>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+
+
+    <footer class="bg-sc relative text-white">
+        <div class="container">
+            <div class="grid grid-cols-12 gap-x-4 gap-y-8 sm:gap-y-10">
+                <div class="col-span-full lg:col-span-3">
+                    <div class="link-logo">
+                        <a class="text-black hover:text-primary custom-logo-link" rel="home" aria-current="page"
+                            href="https://tourhopers.com">
+                            <img src="./assets/images/logo.svg" alt="Tourhopers" class="img-fluid" />
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-span-full lg:col-span-9">
+                    <div class="grid grid-cols-12 gap-4 pt-[20px]">
+                        <span class="col-span-full md:col-span-4 lg:col-span-3 text-center sm:text-left">SUBSCRIBE FOR
+                            UPDATES &amp;
+                            LATEST
+                            OFFERS</span>
+
+                        <form
+                            class="col-span-full md:col-span-8 lg:col-span-9  flex justify-between items-center pl-5 pr-[5px] py-[5px] rounded-[100px] bg-[#25535a]">
+                            <input placeholder="Your Email" type="text"
+                                class="w-full px-5 typeahead bg-transparent border-none" required="" />
+                            <button class="th-btn rounded-r-[20px] rounded-l-[0px]" type="submit">
+                                <span class="hidden md:block">Search</span>
+                                <svg width="14" height="14" viewBox="0 0 14 14" xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="m5.953 1.25.694-.694a.747.747 0 0 1 1.06 0l6.074 6.072a.747.747 0 0 1 0 1.06l-6.075 6.074a.747.747 0 0 1-1.06 0l-.693-.694a.75.75 0 0 1 .013-1.071L9.73 8.409H.75A.75.75 0 0 1 0 7.66v-1c0-.416.334-.75.75-.75h8.981L5.966 2.322a.745.745 0 0 1-.013-1.072">
+                                    </path>
+                                </svg>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+
+                <div class="col-span-full lg:col-span-3 md:col-span-6">
+                    <div class="fo-sep flex flex-col mb-[20px] relative">Important Links</div>
+                    <ul class="menu">
+                        <li>
+                            <a class='hover:text-primary' href="https://tourhopers.com/about-us" title="About Us">About
+                                Us</a>
+                        </li>
+                        <li>
+                            <a class='hover:text-primary' href="https://tourhopers.com/contact"
+                                title="Contact Us">Contact Us</a>
+                        </li>
+                        <li>
+                            <a class='hover:text-primary' href="https://tourhopers.com/faqs" title="FAQs">FAQs</a>
+                        </li>
+                        <li>
+                            <a class='hover:text-primary' href="https://tourhopers.com/reviews"
+                                title="Reviews">Reviews</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="col-span-full lg:col-span-3 md:col-span-6">
+                    <div class="fo-sep flex flex-col mb-[20px] relative">Site Links</div>
+                    <ul class="menu">
+                        <li>
+                            <a class='hover:text-primary' href="https://tourhopers.com/privacy-policy"
+                                title="Privacy Policy">Privacy Policy</a>
+                        </li>
+                        <li>
+                            <a class='hover:text-primary' href="https://tourhopers.com/terms-and-condition"
+                                title="Terms and Condition">Terms and Condition</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="col-span-full lg:col-span-3 md:col-span-6">
+                    <div class="fo-sep flex flex-col mb-[20px] relative">Top Places</div>
+                    <ul class="menu">
+                        <li>
+                            <a class='hover:text-primary' href="https://tourhopers.com/places/india"
+                                title="India">India</a>
+                        </li>
+                        <li>
+                            <a class='hover:text-primary' href="https://tourhopers.com/places/india/delhi"
+                                title="Delhi">Delhi</a>
+                        </li>
+                        <li>
+                            <a class='hover:text-primary' href="https://tourhopers.com/places/ireland"
+                                title="Ireland">Ireland</a>
+                        </li>
+                        <li>
+                            <a class='hover:text-primary' href="https://tourhopers.com/places/ireland/galway"
+                                title="Galway">Galway</a>
+                        </li>
+                        <li>
+                            <a class='hover:text-primary' href="https://tourhopers.com/places/ireland/dublin"
+                                title="Dublin">Dublin</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="col-span-full lg:col-span-3 md:col-span-6">
+                    <div class="fo-bg bg-[#25535a] p-[30px]">
+                        <div class="th-social-links mb-[20px]">
+                            <span class="block mb-[30px]">Follow us on social media</span>
+                            <div class="flex items-center gap-2 flex-wrap">
+                                <a href="https://www.facebook.com/people/Tourhopers/61576130275714/"
+                                    class="group w-[35px] h-[35px] flex items-center justify-center relative overflow-hidden rounded-full bg-white group transition-all duration-300">
+                                    <svg class="relative z-10 fill-gray-900 transition-all duration-300 group-hover:fill-white"
+                                        xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 71 72"
+                                        fill="none">
+                                        <path
+                                            d="M46.4233 38.6403L47.7279 30.3588H39.6917V24.9759C39.6917 22.7114 40.8137 20.4987 44.4013 20.4987H48.1063V13.4465C45.9486 13.1028 43.7685 12.9168 41.5834 12.8901C34.9692 12.8901 30.651 16.8626 30.651 24.0442V30.3588H23.3193V38.6403H30.651V58.671H39.6917V38.6403H46.4233Z" />
+                                    </svg>
+                                    <div
+                                        class="absolute top-full left-0 w-full h-full rounded-full bg-primary z-0 transition-all duration-500 group-hover:top-0">
+                                    </div>
+                                </a>
+                                <a href="https://www.instagram.com/tourhopers/"
+                                    class="w-[35px] h-[35px] flex items-center justify-center relative overflow-hidden rounded-full bg-white group transition-all duration-300">
+                                    <svg class="relative z-10 fill-gray-900 transition-all duration-300 group-hover:fill-white"
+                                        xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 71 72"
+                                        fill="none">
+                                        <path
+                                            d="M27.3762 35.7808C27.3762 31.1786 31.1083 27.4468 35.7132 27.4468C40.3182 27.4468 44.0522 31.1786 44.0522 35.7808C44.0522 40.383 40.3182 44.1148 35.7132 44.1148C31.1083 44.1148 27.3762 40.383 27.3762 35.7808ZM22.8683 35.7808C22.8683 42.8708 28.619 48.618 35.7132 48.618C42.8075 48.618 48.5581 42.8708 48.5581 35.7808C48.5581 28.6908 42.8075 22.9436 35.7132 22.9436C28.619 22.9436 22.8683 28.6908 22.8683 35.7808ZM46.0648 22.4346C46.0646 23.0279 46.2404 23.608 46.5701 24.1015C46.8997 24.595 47.3684 24.9797 47.9168 25.2069C48.4652 25.4342 49.0688 25.4939 49.6511 25.3784C50.2334 25.2628 50.7684 24.9773 51.1884 24.5579C51.6084 24.1385 51.8945 23.6041 52.0105 23.0222C52.1266 22.4403 52.0674 21.8371 51.8404 21.2888C51.6134 20.7406 51.2289 20.2719 50.7354 19.942C50.2418 19.6122 49.6615 19.436 49.0679 19.4358H49.0667C48.2708 19.4361 47.5077 19.7522 46.9449 20.3144C46.3821 20.8767 46.0655 21.6392 46.0648 22.4346ZM25.6072 56.1302C23.1683 56.0192 21.8427 55.6132 20.9618 55.2702C19.7939 54.8158 18.9606 54.2746 18.0845 53.4002C17.2083 52.5258 16.666 51.6938 16.2133 50.5266C15.8699 49.6466 15.4637 48.3214 15.3528 45.884C15.2316 43.2488 15.2073 42.4572 15.2073 35.781C15.2073 29.1048 15.2336 28.3154 15.3528 25.678C15.4639 23.2406 15.8731 21.918 16.2133 21.0354C16.668 19.8682 17.2095 19.0354 18.0845 18.1598C18.9594 17.2842 19.7919 16.7422 20.9618 16.2898C21.8423 15.9466 23.1683 15.5406 25.6072 15.4298C28.244 15.3086 29.036 15.2844 35.7132 15.2844C42.3904 15.2844 43.1833 15.3106 45.8223 15.4298C48.2612 15.5408 49.5846 15.9498 50.4677 16.2898C51.6356 16.7422 52.4689 17.2854 53.345 18.1598C54.2211 19.0342 54.7615 19.8682 55.2161 21.0354C55.5595 21.9154 55.9658 23.2406 56.0767 25.678C56.1979 28.3154 56.2221 29.1048 56.2221 35.781C56.2221 42.4572 56.1979 43.2466 56.0767 45.884C55.9656 48.3214 55.5573 49.6462 55.2161 50.5266C54.7615 51.6938 54.2199 52.5266 53.345 53.4002C52.4701 54.2738 51.6356 54.8158 50.4677 55.2702C49.5872 55.6134 48.2612 56.0194 45.8223 56.1302C43.1855 56.2514 42.3934 56.2756 35.7132 56.2756C29.033 56.2756 28.2432 56.2514 25.6072 56.1302ZM25.4001 10.9322C22.7371 11.0534 20.9174 11.4754 19.3282 12.0934C17.6824 12.7316 16.2892 13.5878 14.897 14.977C13.5047 16.3662 12.6502 17.7608 12.0116 19.4056C11.3933 20.9948 10.971 22.8124 10.8497 25.4738C10.7265 28.1394 10.6982 28.9916 10.6982 35.7808C10.6982 42.57 10.7265 43.4222 10.8497 46.0878C10.971 48.7494 11.3933 50.5668 12.0116 52.156C12.6502 53.7998 13.5049 55.196 14.897 56.5846C16.289 57.9732 17.6824 58.8282 19.3282 59.4682C20.9204 60.0862 22.7371 60.5082 25.4001 60.6294C28.0687 60.7506 28.92 60.7808 35.7132 60.7808C42.5065 60.7808 43.3592 60.7526 46.0264 60.6294C48.6896 60.5082 50.5081 60.0862 52.0983 59.4682C53.7431 58.8282 55.1373 57.9738 56.5295 56.5846C57.9218 55.1954 58.7745 53.7998 59.4149 52.156C60.0332 50.5668 60.4575 48.7492 60.5768 46.0878C60.698 43.4202 60.7262 42.57 60.7262 35.7808C60.7262 28.9916 60.698 28.1394 60.5768 25.4738C60.4555 22.8122 60.0332 20.9938 59.4149 19.4056C58.7745 17.7618 57.9196 16.3684 56.5295 14.977C55.1395 13.5856 53.7431 12.7316 52.1003 12.0934C50.5081 11.4754 48.6894 11.0514 46.0284 10.9322C43.3612 10.811 42.5085 10.7808 35.7152 10.7808C28.922 10.7808 28.0687 10.809 25.4001 10.9322Z" />
+                                    </svg>
+                                    <div
+                                        class="absolute top-full left-0 w-full h-full rounded-full bg-primary z-0 transition-all duration-500 group-hover:top-0">
+                                    </div>
+                                </a>
+                                <a href="https://x.com/tourhopers91794"
+                                    class="w-[35px] h-[35px] flex items-center justify-center relative overflow-hidden rounded-full bg-white group transition-all duration-300">
+                                    <svg class="relative z-10 fill-gray-900 transition-all duration-300 group-hover:fill-white"
+                                        xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 72 72"
+                                        fill="none">
+                                        <path
+                                            d="M40.7568 32.1716L59.3704 11H54.9596L38.7974 29.383L25.8887 11H11L30.5205 38.7983L11 61H15.4111L32.4788 41.5869L46.1113 61H61L40.7557 32.1716H40.7568ZM34.7152 39.0433L32.7374 36.2752L17.0005 14.2492H23.7756L36.4755 32.0249L38.4533 34.7929L54.9617 57.8986H48.1865L34.7152 39.0443V39.0433Z" />
+                                    </svg>
+                                    <div
+                                        class="absolute top-full left-0 w-full h-full rounded-full bg-primary z-0 transition-all duration-500 group-hover:top-0">
+                                    </div>
+                                </a>
+                                <a href="https://www.linkedin.com/company/tourhopers/"
+                                    class="w-[35px] h-[35px] flex items-center justify-center relative overflow-hidden rounded-full bg-white group transition-all duration-300">
+                                    <svg width="15" height="15" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"
+                                        class="relative z-10 fill-gray-900 transition-all duration-300 group-hover:fill-white">
+                                        <path
+                                            d="M6.197 17.5H2.569V5.816h3.629zM4.381 4.223A2.12 2.12 0 0 1 2.28 2.102a2.1 2.1 0 0 1 4.203 0c0 1.16-.941 2.121-2.101 2.121M19.775 17.5h-3.62v-5.687c0-1.355-.027-3.094-1.887-3.094-1.886 0-2.175 1.472-2.175 2.996V17.5H8.468V5.816h3.482V7.41H12c.485-.917 1.667-1.887 3.434-1.887 3.671 0 4.346 2.419 4.346 5.56V17.5z" />
+                                    </svg>
+                                    <div
+                                        class="absolute top-full left-0 w-full h-full rounded-full bg-primary z-0 transition-all duration-500 group-hover:top-0">
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="mail-box">
+                            <span class="block">E-mail support?</span>
+                            <a href="mailto:contact@tourhopers.com">contact@tourhopers.com</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="copywrite flex items-center justify-center gap-[5px] py-[10px] mt-[30px] bg-[#012f36] text-white">
+            &copy; 2026 Tourhopers. All rights reserved.
+        </div>
+
+    </footer>
+
+    <button title="back to top button" id="scroll_to_top">
+        <svg class="fill-white" width="16" viewBox="0 -4.5 20 20" xmlns="http://www.w3.org/2000/svg">
+            <g stroke-width="0"></g>
+            <g stroke-linecap="round" stroke-linejoin="round"></g>
+            <path
+                d="M19.708 10.634c.39-.405.39-1.06 0-1.464L11.444.607a1.95 1.95 0 0 0-2.827 0L.292 9.232c-.385.4-.39 1.048-.01 1.454a.976.976 0 0 0 1.425.01l7.617-7.893a.975.975 0 0 1 1.414 0l7.557 7.83a.974.974 0 0 0 1.413 0"
+                fill-rule="evenodd"></path>
+        </svg>
+    </button>
+</body>
+
+</html>
